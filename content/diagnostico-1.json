@@ -1,0 +1,311 @@
+{
+ "id": "diagnostico-1",
+ "n": 1,
+ "bands": [
+  [
+   1,
+   500
+  ],
+  [
+   501,
+   1500
+  ],
+  [
+   1501,
+   3000
+  ],
+  [
+   3001,
+   6000
+  ],
+  [
+   6001,
+   12000
+  ]
+ ],
+ "words": [
+  {
+   "w": "motsatt",
+   "es": "contrario, opuesto",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "spørsmål",
+   "es": "pregunta",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "heldig",
+   "es": "afortunado, con suerte",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "viktig",
+   "es": "importante",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "plinte",
+   "real": false
+  },
+  {
+   "w": "trulken",
+   "real": false
+  },
+  {
+   "w": "igjen",
+   "es": "otra vez, de nuevo",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "hånd",
+   "es": "mano",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "sannhet",
+   "es": "verdad",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "spedbarn",
+   "es": "bebé lactante",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "glomstre",
+   "real": false
+  },
+  {
+   "w": "nyttig",
+   "es": "útil",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "snøkke",
+   "real": false
+  },
+  {
+   "w": "sunn",
+   "es": "sano, saludable",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "passord",
+   "es": "contraseña",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "fiske",
+   "es": "pescar",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "endelig",
+   "es": "por fin, finalmente",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "dravle",
+   "real": false
+  },
+  {
+   "w": "vennskap",
+   "es": "amistad",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "fjørkel",
+   "real": false
+  },
+  {
+   "w": "ulvesk",
+   "real": false
+  },
+  {
+   "w": "fornuftig",
+   "es": "sensato, razonable",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "pleie",
+   "es": "cuidar; cuidado",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "sykepleier",
+   "es": "enfermero/enfermera",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "sommer",
+   "es": "verano",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "mandag",
+   "es": "lunes",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "hvordan",
+   "es": "cómo",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "bestefar",
+   "es": "abuelo",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "takk",
+   "es": "gracias",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "ansikt",
+   "es": "cara, rostro",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "budsjett",
+   "es": "presupuesto",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "feiring",
+   "es": "celebración",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "brøkkel",
+   "real": false
+  },
+  {
+   "w": "grådighet",
+   "es": "codicia, avaricia",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "skjamle",
+   "real": false
+  },
+  {
+   "w": "middag",
+   "es": "cena (comida principal)",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "lønn",
+   "es": "sueldo, salario",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "venn",
+   "es": "amigo",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "kvemmel",
+   "real": false
+  },
+  {
+   "w": "søster",
+   "es": "hermana",
+   "band": 1,
+   "real": true
+  }
+ ],
+ "listening": [
+  {
+   "level": "A1",
+   "who": "ingrid",
+   "no": "Hei, jeg heter Hanne. Jeg bor i Bergen.",
+   "es": "Hola, me llamo Ingrid. Vivo en Bergen.",
+   "q_es": "¿Dónde vive Hanne?",
+   "options_es": [
+    "En Oslo",
+    "En Bergen",
+    "En Trondheim"
+   ],
+   "answer": 1,
+   "speed": 1.1
+  },
+  {
+   "level": "A1",
+   "who": "ingrid",
+   "no": "Jeg har to katter. De heter Pus og Mons.",
+   "es": "Tengo dos gatos. Se llaman Pus y Mons.",
+   "q_es": "¿Qué animales tiene?",
+   "options_es": [
+    "Un perro",
+    "Dos perros",
+    "Dos gatos"
+   ],
+   "answer": 2,
+   "speed": 1.1
+  },
+  {
+   "level": "A2",
+   "who": "ingrid",
+   "no": "Hver morgen tar jeg bussen til jobben. Turen tar omtrent tjue minutter. Men på fredager sykler jeg, fordi jeg slutter tidlig.",
+   "es": "Cada mañana cojo el autobús al trabajo. El trayecto dura unos veinte minutos. Pero los viernes voy en bici, porque salgo pronto.",
+   "q_es": "¿Cómo va al trabajo los viernes?",
+   "options_es": [
+    "En bicicleta",
+    "En autobús",
+    "Andando"
+   ],
+   "answer": 0,
+   "speed": 1.0
+  },
+  {
+   "level": "B1",
+   "who": "ingrid",
+   "no": "I helgen fikk vi besøk av svigerforeldrene mine. Jeg hadde tenkt å lage fiskesuppe, men fiskebutikken var stengt da jeg kom dit. Derfor endte vi opp med å bestille mat i stedet. Det ble faktisk en veldig hyggelig kveld, og ingen klaget. Neste gang skal jeg nok handle dagen før.",
+   "es": "El fin de semana vinieron mis suegros. Pensaba hacer sopa de pescado, pero la pescadería estaba cerrada cuando llegué. Así que al final pedimos comida a domicilio. En realidad fue una noche muy agradable y nadie se quejó. La próxima vez seguramente compraré el día anterior.",
+   "q_es": "¿Por qué no preparó la sopa de pescado?",
+   "options_es": [
+    "Porque a sus suegros no les gusta el pescado",
+    "Porque la pescadería estaba cerrada",
+    "Porque no tuvo tiempo de cocinar"
+   ],
+   "answer": 1,
+   "speed": 1.0
+  }
+ ],
+ "speaking": {
+  "q_no": "Hei! Fortell litt om deg selv. Hva heter du, hvor kommer du fra, hvor bor du, og hva jobber du med?",
+  "q_es": "Cuéntame un poco de ti: cómo te llamas, de dónde eres, dónde vives y en qué trabajas.",
+  "limit": 45
+ }
+}

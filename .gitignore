@@ -1,0 +1,28 @@
+# configuración personal: tus variables y tu perfil
+.env
+config/perfil.md
+
+# entorno, modelos y datos descargados
+/venv/
+/.venv/
+/models/
+/data/
+node_modules/
+__pycache__/
+*.pyc
+
+# estado: el progreso, las grabaciones y los logs no salen de casa
+/state/
+/.tmp/
+
+# generado por build/
+www/audio/
+www/data/
+
+# datos de terceros que no van en el repo (ver README > What is not included)
+/www-ekte/
+/www-lyder/
+content/freq-no-50k.txt
+content/*-nota.tsv
+content/ekte/
+content/medida/

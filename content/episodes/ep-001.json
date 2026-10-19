@@ -1,0 +1,388 @@
+{
+ "title_no": "Ankomst",
+ "title_es": "La llegada",
+ "summary_es": "Mateo llega a Gardermoen y en el tren a Oslo conoce a Kari, que le pregunta cómo se llama, de dónde es y dónde vive.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Mateo er på Gardermoen. Han tar toget til Oslo.",
+   "es": "Mateo está en Gardermoen. Coge el tren a Oslo."
+  },
+  {
+   "who": "andre_f",
+   "no": "Hei! Er du ny i Norge?",
+   "es": "¡Hola! ¿Eres nuevo en Noruega?"
+  },
+  {
+   "who": "mateo",
+   "no": "Hei! Ja. Jeg heter Mateo.",
+   "es": "¡Hola! Sí. Me llamo Mateo."
+  },
+  {
+   "who": "andre_f",
+   "no": "Hei, Mateo. Jeg heter Kari. Hvor kommer du fra?",
+   "es": "Hola, Mateo. Yo me llamo Kari. ¿De dónde eres?"
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg kommer fra Spania. Fra Bilbao.",
+   "es": "Soy de España. De Bilbao."
+  },
+  {
+   "who": "andre_f",
+   "no": "Spania! Og hvor bor du nå?",
+   "es": "¡España! ¿Y dónde vives ahora?"
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg bor i Oslo. På Grünerløkka.",
+   "es": "Vivo en Oslo. En Grünerløkka."
+  },
+  {
+   "who": "andre_f",
+   "no": "Grünerløkka er fint. Jeg bor i Oslo også.",
+   "es": "Grünerløkka es bonito. Yo también vivo en Oslo."
+  },
+  {
+   "who": "forteller",
+   "no": "Det regner. Mateo smiler.",
+   "es": "Llueve. Mateo sonríe."
+  },
+  {
+   "who": "mateo",
+   "no": "Det regner i Bilbao også!",
+   "es": "¡En Bilbao también llueve!"
+  },
+  {
+   "who": "andre_f",
+   "no": "Velkommen til Oslo, Mateo!",
+   "es": "¡Bienvenido a Oslo, Mateo!"
+  },
+  {
+   "who": "mateo",
+   "no": "Takk! Ha det, Kari!",
+   "es": "¡Gracias! ¡Adiós, Kari!"
+  }
+ ],
+ "glossary": [
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "está / es / eres",
+   "pos": "verbo"
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Gardermoen",
+   "lemma": "Gardermoen",
+   "es": "aeropuerto de Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "han",
+   "lemma": "han",
+   "es": "él",
+   "pos": "pron."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "coge",
+   "pos": "verbo"
+  },
+  {
+   "w": "toget",
+   "lemma": "et tog",
+   "es": "el tren",
+   "pos": "sust."
+  },
+  {
+   "w": "til",
+   "lemma": "til",
+   "es": "a",
+   "pos": "prep."
+  },
+  {
+   "w": "Oslo",
+   "lemma": "Oslo",
+   "es": "Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "ny",
+   "lemma": "ny",
+   "es": "nuevo",
+   "pos": "adj."
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Norge",
+   "lemma": "Norge",
+   "es": "Noruega",
+   "pos": "nombre"
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "heter",
+   "lemma": "å hete",
+   "es": "me llamo",
+   "pos": "verbo"
+  },
+  {
+   "w": "Kari",
+   "lemma": "Kari",
+   "es": "Kari",
+   "pos": "nombre"
+  },
+  {
+   "w": "hvor",
+   "lemma": "hvor",
+   "es": "dónde",
+   "pos": "adv."
+  },
+  {
+   "w": "kommer",
+   "lemma": "å komme",
+   "es": "vienes / vengo",
+   "pos": "verbo"
+  },
+  {
+   "w": "fra",
+   "lemma": "fra",
+   "es": "de",
+   "pos": "prep."
+  },
+  {
+   "w": "Spania",
+   "lemma": "Spania",
+   "es": "España",
+   "pos": "nombre"
+  },
+  {
+   "w": "Bilbao",
+   "lemma": "Bilbao",
+   "es": "Bilbao (ciudad)",
+   "pos": "nombre"
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "bor",
+   "lemma": "å bo",
+   "es": "vives / vivo",
+   "pos": "verbo"
+  },
+  {
+   "w": "nå",
+   "lemma": "nå",
+   "es": "ahora",
+   "pos": "adv."
+  },
+  {
+   "w": "Grünerløkka",
+   "lemma": "Grünerløkka",
+   "es": "barrio de Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "fint",
+   "lemma": "fin",
+   "es": "bonito",
+   "pos": "adj."
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "(impersonal); en «ha det»",
+   "pos": "pron."
+  },
+  {
+   "w": "regner",
+   "lemma": "å regne",
+   "es": "llueve",
+   "pos": "verbo"
+  },
+  {
+   "w": "smiler",
+   "lemma": "å smile",
+   "es": "sonríe",
+   "pos": "verbo"
+  },
+  {
+   "w": "velkommen",
+   "lemma": "velkommen",
+   "es": "bienvenido",
+   "pos": "adj."
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias",
+   "pos": "interj."
+  },
+  {
+   "w": "ha",
+   "lemma": "ha det",
+   "es": "adiós (en «ha det»)",
+   "pos": "expr."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Cómo va Mateo de Gardermoen a Oslo?",
+   "options_es": [
+    "En taxi",
+    "En tren",
+    "En autobús"
+   ],
+   "answer": 1,
+   "why_es": "El narrador dice «Han tar toget til Oslo»."
+  },
+  {
+   "q_es": "¿Dónde vive Mateo ahora?",
+   "options_es": [
+    "En Bilbao",
+    "En Gardermoen",
+    "En Grünerløkka, en Oslo"
+   ],
+   "answer": 2,
+   "why_es": "Mateo dice «Jeg bor i Oslo. På Grünerløkka»."
+  },
+  {
+   "q_es": "¿Por qué sonríe Mateo?",
+   "options_es": [
+    "Porque llueve, como en Bilbao",
+    "Porque hace sol",
+    "Porque Kari es de España"
+   ],
+   "answer": 0,
+   "why_es": "«Det regner i Bilbao også!»: en su ciudad también llueve."
+  }
+ ],
+ "phrases": [
+  3,
+  4,
+  6
+ ],
+ "shadow": [
+  1,
+  9,
+  10
+ ],
+ "speak": {
+  "q_no": "Hei! Hva heter du? Hvor kommer du fra, og hvor bor du?",
+  "q_es": "¡Hola! ¿Cómo te llamas? ¿De dónde eres y dónde vives?",
+  "hint_es": "Empieza con: Jeg heter… Jeg kommer fra… Jeg bor i…",
+  "model_no": "Jeg heter Ana. Jeg kommer fra Spania, fra Sevilla. Jeg bor i Valencia.",
+  "model_es": "Me llamo Ana. Soy de España, de Sevilla. Vivo en Valencia."
+ },
+ "focus_es": "Presentarte: Jeg heter… · Jeg kommer fra… · Jeg bor i…",
+ "new_words": [
+  "å være",
+  "på",
+  "han",
+  "å ta",
+  "et tog",
+  "til",
+  "hei",
+  "du",
+  "ny",
+  "i",
+  "ja",
+  "jeg",
+  "å hete",
+  "hvor",
+  "å komme",
+  "fra",
+  "og",
+  "å bo",
+  "nå",
+  "fin",
+  "også",
+  "det",
+  "å regne",
+  "å smile",
+  "velkommen",
+  "takk",
+  "ha det"
+ ],
+ "id": "ep-001",
+ "n": 1,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:31:39",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 77,
+  "changes": [
+   "Revisión general: el noruego está bien en gramática, ortografía (bokmål 2005), orden V2 y naturalidad; no hace falta tocar las líneas. Son 12 líneas y unas 70 palabras, todo en presente.",
+   "Límite de 6 palabras nuevas: en el episodio 1 no hay palabras conocidas, así que es imposible cumplirlo. Dejo las 27 palabras básicas porque todas hacen falta para presentarse.",
+   "Glosario «heter»: cambio «me llamo» de modo que solo recoge lo que sale en el texto (siempre «Jeg heter»).",
+   "Glosario «det»: añado que también aparece dentro de «ha det», además de como sujeto impersonal.",
+   "Glosario «ha»: dejo claro que solo funciona dentro de la expresión «ha det» (adiós).",
+   "Respuesta modelo: cambio el orden a «Jeg kommer fra Spania, fra …» para que copie la estructura que dice Mateo en el episodio."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.86,
+   "top2k": 0.912,
+   "rare": [
+    "coru",
+    "kari"
+   ]
+  }
+ }
+}

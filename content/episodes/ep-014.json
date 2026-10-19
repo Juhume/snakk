@@ -1,0 +1,436 @@
+{
+ "title_no": "Helgen",
+ "title_es": "El fin de semana",
+ "summary_es": "Es viernes y Lars le pregunta a Mateo qué va a hacer el fin de semana. Mateo pensaba quedarse en casa, pero acaban quedando el sábado para ir de excursión por la nieve y el domingo para correr juntos.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Det er fredag. Lars og Mateo drikker kaffe.",
+   "es": "Es viernes. Lars y Mateo se toman un café."
+  },
+  {
+   "who": "lars",
+   "no": "Hei, Mateo! Hva skal du gjøre i helgen?",
+   "es": "¡Hola, Mateo! ¿Qué vas a hacer el fin de semana?"
+  },
+  {
+   "who": "mateo",
+   "no": "I helgen? Jeg skal være hjemme.",
+   "es": "¿El fin de semana? Me voy a quedar en casa."
+  },
+  {
+   "who": "lars",
+   "no": "Hjemme? Nei! Skal vi gå på tur på lørdag?",
+   "es": "¿En casa? ¡No! ¿Vamos de excursión el sábado?"
+  },
+  {
+   "who": "mateo",
+   "no": "En tur? Ja, gjerne! Hva skal vi gjøre?",
+   "es": "¿Una excursión? ¡Sí, encantado! ¿Qué vamos a hacer?"
+  },
+  {
+   "who": "lars",
+   "no": "Vi tar T-banen og går i snøen.",
+   "es": "Cogemos el metro y andamos por la nieve."
+  },
+  {
+   "who": "mateo",
+   "no": "Fint! Og på søndag skal jeg løpe.",
+   "es": "¡Genial! Y el domingo voy a correr."
+  },
+  {
+   "who": "lars",
+   "no": "På søndag? Det er kaldt, Mateo!",
+   "es": "¿El domingo? ¡Hace frío, Mateo!"
+  },
+  {
+   "who": "mateo",
+   "no": "Ha ha! Jeg har lue og votter nå.",
+   "es": "¡Ja, ja! Ahora tengo gorro y manoplas."
+  },
+  {
+   "who": "lars",
+   "no": "Skal vi løpe sammen på søndag også?",
+   "es": "¿Corremos juntos el domingo también?"
+  },
+  {
+   "who": "mateo",
+   "no": "Ja, gjerne! Og lørdag klokka ni?",
+   "es": "¡Sí, claro! ¿Y el sábado a las nueve?"
+  },
+  {
+   "who": "lars",
+   "no": "Ja, klokka ni. God helg, Mateo!",
+   "es": "Sí, a las nueve. ¡Buen fin de semana, Mateo!"
+  }
+ ],
+ "glossary": [
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "(sujeto impersonal)",
+   "pos": "pron."
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "es / hace",
+   "pos": "verbo"
+  },
+  {
+   "w": "fredag",
+   "lemma": "en fredag",
+   "es": "viernes",
+   "pos": "sust."
+  },
+  {
+   "w": "Lars",
+   "lemma": "Lars",
+   "es": "Lars",
+   "pos": "nombre"
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "drikker",
+   "lemma": "å drikke",
+   "es": "toman, beben",
+   "pos": "verbo"
+  },
+  {
+   "w": "kaffe",
+   "lemma": "en kaffe",
+   "es": "café",
+   "pos": "sust."
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "hva",
+   "lemma": "hva",
+   "es": "qué",
+   "pos": "pron."
+  },
+  {
+   "w": "skal",
+   "lemma": "å skulle",
+   "es": "vas a / voy a / vamos a",
+   "pos": "verbo"
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "gjøre",
+   "lemma": "å gjøre",
+   "es": "hacer",
+   "pos": "verbo"
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "este (fin de semana); por (la nieve)",
+   "pos": "prep."
+  },
+  {
+   "w": "helgen",
+   "lemma": "en helg",
+   "es": "el fin de semana",
+   "pos": "sust."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "være",
+   "lemma": "å være",
+   "es": "estar, quedarse",
+   "pos": "verbo"
+  },
+  {
+   "w": "hjemme",
+   "lemma": "hjemme",
+   "es": "en casa",
+   "pos": "adv."
+  },
+  {
+   "w": "nei",
+   "lemma": "nei",
+   "es": "no",
+   "pos": "interj."
+  },
+  {
+   "w": "vi",
+   "lemma": "vi",
+   "es": "nosotros",
+   "pos": "pron."
+  },
+  {
+   "w": "gå",
+   "lemma": "å gå",
+   "es": "ir (andando)",
+   "pos": "verbo"
+  },
+  {
+   "w": "går",
+   "lemma": "å gå",
+   "es": "andamos",
+   "pos": "verbo"
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "de (excursión) / el (día)",
+   "pos": "prep."
+  },
+  {
+   "w": "tur",
+   "lemma": "en tur",
+   "es": "excursión",
+   "pos": "sust."
+  },
+  {
+   "w": "lørdag",
+   "lemma": "en lørdag",
+   "es": "sábado",
+   "pos": "sust."
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "una",
+   "pos": "det."
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "gjerne",
+   "lemma": "gjerne",
+   "es": "con gusto, encantado",
+   "pos": "adv."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "cogemos",
+   "pos": "verbo"
+  },
+  {
+   "w": "T-banen",
+   "lemma": "en T-bane",
+   "es": "el metro",
+   "pos": "sust."
+  },
+  {
+   "w": "snøen",
+   "lemma": "en snø",
+   "es": "la nieve",
+   "pos": "sust."
+  },
+  {
+   "w": "fint",
+   "lemma": "fin",
+   "es": "genial, qué bien",
+   "pos": "adj."
+  },
+  {
+   "w": "søndag",
+   "lemma": "en søndag",
+   "es": "domingo",
+   "pos": "sust."
+  },
+  {
+   "w": "løpe",
+   "lemma": "å løpe",
+   "es": "correr",
+   "pos": "verbo"
+  },
+  {
+   "w": "kaldt",
+   "lemma": "kald",
+   "es": "frío",
+   "pos": "adj."
+  },
+  {
+   "w": "ha",
+   "lemma": "ha ha",
+   "es": "ja, ja (risa)",
+   "pos": "interj."
+  },
+  {
+   "w": "har",
+   "lemma": "å ha",
+   "es": "tengo",
+   "pos": "verbo"
+  },
+  {
+   "w": "lue",
+   "lemma": "ei/en lue",
+   "es": "gorro",
+   "pos": "sust."
+  },
+  {
+   "w": "votter",
+   "lemma": "en vott",
+   "es": "manoplas",
+   "pos": "sust."
+  },
+  {
+   "w": "nå",
+   "lemma": "nå",
+   "es": "ahora",
+   "pos": "adv."
+  },
+  {
+   "w": "sammen",
+   "lemma": "sammen",
+   "es": "juntos",
+   "pos": "adv."
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  },
+  {
+   "w": "klokka",
+   "lemma": "ei/en klokke",
+   "es": "a las (hora)",
+   "pos": "sust."
+  },
+  {
+   "w": "ni",
+   "lemma": "ni",
+   "es": "nueve",
+   "pos": "núm."
+  },
+  {
+   "w": "god",
+   "lemma": "god",
+   "es": "buen",
+   "pos": "adj."
+  },
+  {
+   "w": "helg",
+   "lemma": "en helg",
+   "es": "fin de semana",
+   "pos": "sust."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Qué le propone Lars a Mateo para el sábado?",
+   "options_es": [
+    "Quedarse en casa",
+    "Ir de excursión",
+    "Ir al cine"
+   ],
+   "answer": 1,
+   "why_es": "Lars dice «Skal vi gå på tur på lørdag?»."
+  },
+  {
+   "q_es": "¿Qué va a hacer Mateo el domingo?",
+   "options_es": [
+    "Correr",
+    "Trabajar",
+    "Comprar una chaqueta"
+   ],
+   "answer": 0,
+   "why_es": "Mateo dice «på søndag skal jeg løpe», y Lars propone «Skal vi løpe sammen»."
+  },
+  {
+   "q_es": "¿A qué hora quedan el sábado?",
+   "options_es": [
+    "A las siete",
+    "A las nueve",
+    "A las ocho"
+   ],
+   "answer": 1,
+   "why_es": "«Og lørdag klokka ni?» — «Ja, klokka ni.»"
+  }
+ ],
+ "phrases": [
+  1,
+  3,
+  9
+ ],
+ "shadow": [
+  2,
+  6,
+  11
+ ],
+ "speak": {
+  "q_no": "Hva skal du gjøre i helgen?",
+  "q_es": "¿Qué vas a hacer el fin de semana?",
+  "hint_es": "Empieza con: På lørdag skal jeg… / På søndag skal jeg…",
+  "model_no": "På lørdag skal jeg svømme. På søndag skal jeg være hjemme og lage mat.",
+  "model_es": "El sábado voy a nadar. El domingo me voy a quedar en casa y voy a cocinar."
+ },
+ "focus_es": "Hacer planes: Hva skal du gjøre i helgen? · Jeg skal… · Skal vi…? · på lørdag / på søndag",
+ "new_words": [
+  "en fredag",
+  "en helg",
+  "å skulle",
+  "en tur",
+  "en lørdag",
+  "en søndag"
+ ],
+ "id": "ep-014",
+ "n": 14,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:52:09",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 99,
+  "changes": [
+   "Línea 1: quito «Det er fredag!»: lo acaba de decir el narrador y sobraba repetirlo.",
+   "Línea 4: «Hvor skal vi gå?» pasa a «Hva skal vi gjøre?», porque la línea 5 («Vi tar T-banen…») no decía adónde iban y la respuesta no encajaba. Además repite la pauta del episodio.",
+   "Línea 5: «Snøen er fin.» pasa a «og går i snøen», que sí responde a la pregunta y sin palabras nuevas. «Gå på tur i snøen» suena natural.",
+   "Línea 10: añado «Og» («Og lørdag klokka ni?») para que se entienda que Mateo vuelve a hablar del sábado. Traducción: «¿Y el sábado a las nueve?».",
+   "Pregunta 3: cambio la opción «A las veinte» (nadie lo diría así) por «A las ocho». Actualizo el «why_es» con el texto nuevo.",
+   "Glosario: quito «hvor» y «fin», que ya no salen. Añado «går» (å gå, 'andamos'). Amplío el sentido de «i» a 'por (la nieve)' y ajusto «er» y «en» a cómo se usan aquí.",
+   "Sigue habiendo 6 palabras nuevas, todo en presente y unas 75 palabras: cumple el nivel A1. Dejo la respuesta modelo como estaba: «lage mat» no sale en el episodio, pero es correcto y natural."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.802,
+   "top2k": 0.901,
+   "rare": [
+    "lue",
+    "snøen",
+    "t-banen",
+    "votter"
+   ]
+  }
+ }
+}

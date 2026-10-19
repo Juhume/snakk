@@ -1,0 +1,311 @@
+{
+ "id": "diagnostico-2",
+ "n": 2,
+ "bands": [
+  [
+   1,
+   500
+  ],
+  [
+   501,
+   1500
+  ],
+  [
+   1501,
+   3000
+  ],
+  [
+   3001,
+   6000
+  ],
+  [
+   6001,
+   12000
+  ]
+ ],
+ "words": [
+  {
+   "w": "krype",
+   "es": "gatear, arrastrarse",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "hvorfor",
+   "es": "por qué",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "gromse",
+   "real": false
+  },
+  {
+   "w": "barbere",
+   "es": "afeitar",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "vrøkle",
+   "real": false
+  },
+  {
+   "w": "gjette",
+   "es": "adivinar",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "hurtig",
+   "es": "rápido",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "venstre",
+   "es": "izquierda",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "snirpe",
+   "real": false
+  },
+  {
+   "w": "skvimme",
+   "real": false
+  },
+  {
+   "w": "blørne",
+   "real": false
+  },
+  {
+   "w": "skikk",
+   "es": "costumbre",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "lyve",
+   "es": "mentir",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "kveg",
+   "es": "ganado",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "sove",
+   "es": "dormir",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "hodepine",
+   "es": "dolor de cabeza",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "gjerne",
+   "es": "con gusto, de buena gana",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "hjemme",
+   "es": "en casa",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "låne",
+   "es": "prestar, pedir prestado",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "tyggegummi",
+   "es": "chicle",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "flaske",
+   "es": "botella",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "skjebne",
+   "es": "destino",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "bekymret",
+   "es": "preocupado",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "fjunde",
+   "real": false
+  },
+  {
+   "w": "kjolde",
+   "real": false
+  },
+  {
+   "w": "dyktig",
+   "es": "hábil, competente",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "tynn",
+   "es": "delgado, fino",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "trolpe",
+   "real": false
+  },
+  {
+   "w": "prøsk",
+   "real": false
+  },
+  {
+   "w": "mynt",
+   "es": "moneda",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "tåle",
+   "es": "soportar, aguantar",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "velkommen",
+   "es": "bienvenido",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "språk",
+   "es": "idioma, lengua",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "sannhet",
+   "es": "verdad",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "trett",
+   "es": "cansado",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "nydelig",
+   "es": "precioso, delicioso",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "sunn",
+   "es": "sano, saludable",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "tavrik",
+   "real": false
+  },
+  {
+   "w": "utrolig",
+   "es": "increíble",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "mellom",
+   "es": "entre",
+   "band": 0,
+   "real": true
+  }
+ ],
+ "listening": [
+  {
+   "level": "A1",
+   "who": "ingrid",
+   "no": "Jeg heter Hanne. Jeg har to barn og en katt.",
+   "es": "Me llamo Hanne. Tengo dos hijos y un gato.",
+   "q_es": "¿Cuántos hijos tiene Hanne?",
+   "options_es": [
+    "Uno",
+    "Dos",
+    "Tres"
+   ],
+   "answer": 1,
+   "speed": 1.1
+  },
+  {
+   "level": "A1",
+   "who": "lars",
+   "no": "Jeg står opp klokka sju. Så drikker jeg kaffe.",
+   "es": "Me levanto a las siete. Luego bebo café.",
+   "q_es": "¿Qué bebe Lars por la mañana?",
+   "options_es": [
+    "Té",
+    "Zumo",
+    "Café"
+   ],
+   "answer": 2,
+   "speed": 1.1
+  },
+  {
+   "level": "A2",
+   "who": "siri",
+   "no": "På lørdag skal jeg spille fotball med noen venner. Etterpå skal vi spise pizza hjemme hos meg. På søndag vil jeg bare slappe av.",
+   "es": "El sábado voy a jugar al fútbol con unos amigos. Después vamos a comer pizza en mi casa. El domingo solo quiero descansar.",
+   "q_es": "¿Qué quiere hacer Siri el domingo?",
+   "options_es": [
+    "Descansar",
+    "Jugar al fútbol",
+    "Comer pizza con amigos"
+   ],
+   "answer": 0,
+   "speed": 1.0
+  },
+  {
+   "level": "B1",
+   "who": "tutor",
+   "no": "I går ringte jeg legen fordi jeg har hatt vondt i ryggen i over en uke. Jeg fikk ikke time før neste torsdag, så jeg må vente litt. I mellomtiden prøver jeg å gå en tur hver dag i stedet for å sitte foran datamaskinen hele tiden. Det hjelper faktisk litt. Hvis det ikke blir bedre, skal jeg be om sykmelding.",
+   "es": "Ayer llamé al médico porque llevo más de una semana con dolor de espalda. No me dieron cita hasta el jueves que viene, así que tengo que esperar un poco. Mientras tanto intento dar un paseo cada día en lugar de estar sentado delante del ordenador todo el tiempo. La verdad es que ayuda un poco. Si no mejora, pediré la baja.",
+   "q_es": "¿Qué hace mientras espera la cita con el médico?",
+   "options_es": [
+    "Toma pastillas para el dolor",
+    "Sale a caminar todos los días",
+    "Trabaja más horas con el ordenador"
+   ],
+   "answer": 1,
+   "speed": 1.0
+  }
+ ],
+ "speaking": {
+  "q_no": "Hei! Fortell litt om deg selv. Hva heter du, hvor kommer du fra, hvor bor du, og hva jobber du med?",
+  "q_es": "Cuéntame un poco de ti: cómo te llamas, de dónde eres, dónde vives y en qué trabajas.",
+  "limit": 45
+ }
+}

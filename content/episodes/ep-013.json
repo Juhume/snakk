@@ -1,0 +1,422 @@
+{
+ "title_no": "Snø!",
+ "title_es": "¡Nieve!",
+ "summary_es": "Nieva por primera vez en Oslo y Mateo quiere ir a correr sin gorro ni manoplas. Ingrid le presta los suyos y le manda a la tienda de la esquina a comprarse una chaqueta.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Det er tirsdag. Det snør i Oslo!",
+   "es": "Es martes. ¡Está nevando en Oslo!"
+  },
+  {
+   "who": "mateo",
+   "no": "Ingrid! Det snør! Snø i Oslo!",
+   "es": "¡Ingrid! ¡Está nevando! ¡Nieve en Oslo!"
+  },
+  {
+   "who": "ingrid",
+   "no": "Hei, Mateo! Ja, nå snør det. Hvor går du?",
+   "es": "¡Hola, Mateo! Sí, ya está nevando. ¿Adónde vas?"
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg går til løpeklubben. Det er tirsdag!",
+   "es": "Voy al club de running. ¡Es martes!"
+  },
+  {
+   "who": "ingrid",
+   "no": "Det er kaldt, Mateo! Du trenger en god jakke.",
+   "es": "¡Hace frío, Mateo! Necesitas una buena chaqueta."
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg har ikke lue. Og ikke votter.",
+   "es": "No tengo gorro. Ni manoplas."
+  },
+  {
+   "who": "ingrid",
+   "no": "Du trenger lue, votter og jakke. Kom!",
+   "es": "Necesitas gorro, manoplas y chaqueta. ¡Ven!"
+  },
+  {
+   "who": "forteller",
+   "no": "Ingrid kommer med ei lue og votter.",
+   "es": "Ingrid viene con un gorro y unas manoplas."
+  },
+  {
+   "who": "ingrid",
+   "no": "Vær så god! Lua er fin.",
+   "es": "¡Toma! El gorro es bonito."
+  },
+  {
+   "who": "mateo",
+   "no": "Takk, Ingrid! Nå trenger jeg en jakke.",
+   "es": "¡Gracias, Ingrid! Ahora necesito una chaqueta."
+  },
+  {
+   "who": "ingrid",
+   "no": "Butikken er på hjørnet.",
+   "es": "La tienda está en la esquina."
+  },
+  {
+   "who": "mateo",
+   "no": "Først butikken, så løpeklubben. Ha det!",
+   "es": "Primero la tienda y luego el club. ¡Hasta luego!"
+  }
+ ],
+ "glossary": [
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "(sujeto impersonal)",
+   "pos": "pron."
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "es / está",
+   "pos": "verbo"
+  },
+  {
+   "w": "tirsdag",
+   "lemma": "en tirsdag",
+   "es": "martes",
+   "pos": "sust."
+  },
+  {
+   "w": "snør",
+   "lemma": "å snø",
+   "es": "nieva",
+   "pos": "verbo"
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Oslo",
+   "lemma": "Oslo",
+   "es": "Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "Ingrid",
+   "lemma": "Ingrid",
+   "es": "Ingrid",
+   "pos": "nombre"
+  },
+  {
+   "w": "snø",
+   "lemma": "en snø",
+   "es": "nieve",
+   "pos": "sust."
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "nå",
+   "lemma": "nå",
+   "es": "ahora, ya",
+   "pos": "adv."
+  },
+  {
+   "w": "hvor",
+   "lemma": "hvor",
+   "es": "adónde",
+   "pos": "adv."
+  },
+  {
+   "w": "går",
+   "lemma": "å gå",
+   "es": "vas / voy",
+   "pos": "verbo"
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "til",
+   "lemma": "til",
+   "es": "a",
+   "pos": "prep."
+  },
+  {
+   "w": "løpeklubben",
+   "lemma": "en løpeklubb",
+   "es": "el club de running",
+   "pos": "sust."
+  },
+  {
+   "w": "kaldt",
+   "lemma": "kald",
+   "es": "frío",
+   "pos": "adj."
+  },
+  {
+   "w": "trenger",
+   "lemma": "å trenge",
+   "es": "necesitas / necesito",
+   "pos": "verbo"
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un, una",
+   "pos": "det."
+  },
+  {
+   "w": "god",
+   "lemma": "god",
+   "es": "buena",
+   "pos": "adj."
+  },
+  {
+   "w": "jakke",
+   "lemma": "ei/en jakke",
+   "es": "chaqueta",
+   "pos": "sust."
+  },
+  {
+   "w": "har",
+   "lemma": "å ha",
+   "es": "tengo",
+   "pos": "verbo"
+  },
+  {
+   "w": "ikke",
+   "lemma": "ikke",
+   "es": "no",
+   "pos": "adv."
+  },
+  {
+   "w": "lue",
+   "lemma": "ei/en lue",
+   "es": "gorro",
+   "pos": "sust."
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "votter",
+   "lemma": "en vott",
+   "es": "manoplas",
+   "pos": "sust."
+  },
+  {
+   "w": "kom",
+   "lemma": "å komme",
+   "es": "ven",
+   "pos": "verbo"
+  },
+  {
+   "w": "kommer",
+   "lemma": "å komme",
+   "es": "viene",
+   "pos": "verbo"
+  },
+  {
+   "w": "med",
+   "lemma": "med",
+   "es": "con",
+   "pos": "prep."
+  },
+  {
+   "w": "ei",
+   "lemma": "ei",
+   "es": "un, una (fem.)",
+   "pos": "det."
+  },
+  {
+   "w": "vær så god",
+   "lemma": "vær så god",
+   "es": "toma, aquí tienes",
+   "pos": "expr."
+  },
+  {
+   "w": "lua",
+   "lemma": "ei/en lue",
+   "es": "el gorro",
+   "pos": "sust."
+  },
+  {
+   "w": "fin",
+   "lemma": "fin",
+   "es": "bonito",
+   "pos": "adj."
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias",
+   "pos": "interj."
+  },
+  {
+   "w": "butikken",
+   "lemma": "en butikk",
+   "es": "la tienda",
+   "pos": "sust."
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "hjørnet",
+   "lemma": "et hjørne",
+   "es": "la esquina",
+   "pos": "sust."
+  },
+  {
+   "w": "først",
+   "lemma": "først",
+   "es": "primero",
+   "pos": "adv."
+  },
+  {
+   "w": "så",
+   "lemma": "så",
+   "es": "luego",
+   "pos": "adv."
+  },
+  {
+   "w": "ha det",
+   "lemma": "ha det",
+   "es": "hasta luego",
+   "pos": "expr."
+  },
+  {
+   "w": "ha",
+   "lemma": "å ha",
+   "es": "(ha det = adiós)",
+   "pos": "verbo"
+  },
+  {
+   "w": "vær",
+   "lemma": "å være",
+   "es": "(vær så god = toma)",
+   "pos": "verbo"
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Adónde va Mateo?",
+   "options_es": [
+    "Al club de running",
+    "A la oficina",
+    "A la cafetería"
+   ],
+   "answer": 0,
+   "why_es": "Mateo dice: «Jeg går til løpeklubben»."
+  },
+  {
+   "q_es": "¿Qué no tiene Mateo?",
+   "options_es": [
+    "Zapatillas",
+    "Gorro y manoplas",
+    "Paraguas"
+   ],
+   "answer": 1,
+   "why_es": "Mateo dice: «Jeg har ikke lue. Og ikke votter»."
+  },
+  {
+   "q_es": "¿Dónde está la tienda?",
+   "options_es": [
+    "En Gardermoen",
+    "En el centro",
+    "En la esquina"
+   ],
+   "answer": 2,
+   "why_es": "Ingrid dice: «Butikken er på hjørnet»."
+  }
+ ],
+ "phrases": [
+  4,
+  6,
+  9
+ ],
+ "shadow": [
+  1,
+  5,
+  10
+ ],
+ "speak": {
+  "q_no": "Det er kaldt. Hva trenger du?",
+  "q_es": "Hace frío. ¿Qué necesitas?",
+  "hint_es": "Empieza con: Jeg trenger…",
+  "model_no": "Jeg trenger ei lue og votter. Og jeg trenger en jakke.",
+  "model_es": "Necesito un gorro y unas manoplas. Y necesito una chaqueta."
+ },
+ "focus_es": "El frío y la ropa: Det snør · Det er kaldt · Jeg trenger lue, votter og jakke",
+ "new_words": [
+  "en snø",
+  "å snø",
+  "ei/en lue",
+  "en vott",
+  "ei/en jakke",
+  "å trenge"
+ ],
+ "id": "ep-013",
+ "n": 13,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:50:28",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 88,
+  "changes": [
+   "Línea 7: «vuelve» → «viene»; «kommer med» significa «viene con» y en la escena Ingrid no se ha ido.",
+   "Glosario: «kommer» ahora significa solo «viene», igual que en la traducción corregida.",
+   "Línea 2: «ya nieva» → «ya está nevando», que suena más natural en español.",
+   "Resto revisado sin cambios: gramática, V2, lugar de «ikke», nivel A1, 6 palabras nuevas, glosario completo, preguntas con una sola respuesta correcta y respuesta modelo correcta."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.716,
+   "top2k": 0.757,
+   "rare": [
+    "lua",
+    "lue",
+    "løpeklubben",
+    "snør",
+    "votter"
+   ]
+  }
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "title_no": "På kafeen",
+ "title_es": "En la cafetería",
+ "summary_es": "Mateo entra en una cafetería de Grünerløkka, pide su primer café a Siri, pregunta cuánto cuesta y también se lleva un pan.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Mateo er på en kafé på Grünerløkka. Han vil ha kaffe.",
+   "es": "Mateo está en una cafetería de Grünerløkka. Quiere un café."
+  },
+  {
+   "who": "siri",
+   "no": "Hei! Hva vil du ha?",
+   "es": "¡Hola! ¿Qué te pongo?"
+  },
+  {
+   "who": "mateo",
+   "no": "Hei! Kan jeg få en kaffe, takk?",
+   "es": "¡Hola! ¿Me pones un café, por favor?"
+  },
+  {
+   "who": "siri",
+   "no": "Ja, en kaffe. Vær så god!",
+   "es": "Sí, un café. ¡Aquí tienes!"
+  },
+  {
+   "who": "mateo",
+   "no": "Takk! Hva koster kaffen?",
+   "es": "¡Gracias! ¿Cuánto cuesta el café?"
+  },
+  {
+   "who": "siri",
+   "no": "Det koster tjue. Er du ny i Oslo?",
+   "es": "Son veinte. ¿Eres nuevo en Oslo?"
+  },
+  {
+   "who": "mateo",
+   "no": "Ja, jeg heter Mateo. Jeg kommer fra Spania.",
+   "es": "Sí, me llamo Mateo. Soy de España."
+  },
+  {
+   "who": "siri",
+   "no": "Velkommen til Oslo! Jeg heter Siri.",
+   "es": "¡Bienvenido a Oslo! Yo me llamo Siri."
+  },
+  {
+   "who": "mateo",
+   "no": "Kan jeg også få et brød?",
+   "es": "¿Me pones también un pan?"
+  },
+  {
+   "who": "siri",
+   "no": "Ja, vær så god! Brødet koster også tjue.",
+   "es": "¡Claro, aquí tienes! El pan también cuesta veinte."
+  },
+  {
+   "who": "forteller",
+   "no": "Mateo tar kaffen og brødet. Han smiler.",
+   "es": "Mateo coge el café y el pan. Sonríe."
+  },
+  {
+   "who": "mateo",
+   "no": "Takk, Siri! Ha det!",
+   "es": "¡Gracias, Siri! ¡Hasta luego!"
+  }
+ ],
+ "glossary": [
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "está / eres",
+   "pos": "verbo"
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un, una",
+   "pos": "det."
+  },
+  {
+   "w": "kafé",
+   "lemma": "en kafé",
+   "es": "cafetería",
+   "pos": "sust."
+  },
+  {
+   "w": "Grünerløkka",
+   "lemma": "Grünerløkka",
+   "es": "Grünerløkka (barrio)",
+   "pos": "nombre"
+  },
+  {
+   "w": "han",
+   "lemma": "han",
+   "es": "él",
+   "pos": "pron."
+  },
+  {
+   "w": "vil",
+   "lemma": "å ville",
+   "es": "quiere(s)",
+   "pos": "verbo"
+  },
+  {
+   "w": "ha",
+   "lemma": "å ha",
+   "es": "tomar, tener",
+   "pos": "verbo"
+  },
+  {
+   "w": "kaffe",
+   "lemma": "en kaffe",
+   "es": "café",
+   "pos": "sust."
+  },
+  {
+   "w": "kaffen",
+   "lemma": "en kaffe",
+   "es": "el café",
+   "pos": "sust."
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "hva",
+   "lemma": "hva",
+   "es": "qué",
+   "pos": "pron."
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "kan",
+   "lemma": "å kunne",
+   "es": "puedo",
+   "pos": "verbo"
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "få",
+   "lemma": "å få",
+   "es": "recibir, tomar",
+   "pos": "verbo"
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias, por favor",
+   "pos": "interj."
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "vær",
+   "lemma": "vær så god",
+   "es": "aquí tienes",
+   "pos": "expr."
+  },
+  {
+   "w": "så",
+   "lemma": "vær så god",
+   "es": "aquí tienes",
+   "pos": "expr."
+  },
+  {
+   "w": "god",
+   "lemma": "vær så god",
+   "es": "aquí tienes",
+   "pos": "expr."
+  },
+  {
+   "w": "koster",
+   "lemma": "å koste",
+   "es": "cuesta",
+   "pos": "verbo"
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "eso",
+   "pos": "pron."
+  },
+  {
+   "w": "tjue",
+   "lemma": "tjue",
+   "es": "veinte",
+   "pos": "núm."
+  },
+  {
+   "w": "ny",
+   "lemma": "ny",
+   "es": "nuevo",
+   "pos": "adj."
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Oslo",
+   "lemma": "Oslo",
+   "es": "Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "heter",
+   "lemma": "å hete",
+   "es": "me llamo",
+   "pos": "verbo"
+  },
+  {
+   "w": "kommer",
+   "lemma": "å komme",
+   "es": "vengo, soy (de)",
+   "pos": "verbo"
+  },
+  {
+   "w": "fra",
+   "lemma": "fra",
+   "es": "de",
+   "pos": "prep."
+  },
+  {
+   "w": "Spania",
+   "lemma": "Spania",
+   "es": "España",
+   "pos": "nombre"
+  },
+  {
+   "w": "velkommen",
+   "lemma": "velkommen",
+   "es": "bienvenido",
+   "pos": "interj."
+  },
+  {
+   "w": "til",
+   "lemma": "til",
+   "es": "a",
+   "pos": "prep."
+  },
+  {
+   "w": "Siri",
+   "lemma": "Siri",
+   "es": "Siri",
+   "pos": "nombre"
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  },
+  {
+   "w": "et",
+   "lemma": "et",
+   "es": "un",
+   "pos": "det."
+  },
+  {
+   "w": "brød",
+   "lemma": "et brød",
+   "es": "pan",
+   "pos": "sust."
+  },
+  {
+   "w": "brødet",
+   "lemma": "et brød",
+   "es": "el pan",
+   "pos": "sust."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "coge",
+   "pos": "verbo"
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "smiler",
+   "lemma": "å smile",
+   "es": "sonríe",
+   "pos": "verbo"
+  },
+  {
+   "w": "ha det",
+   "lemma": "ha det",
+   "es": "hasta luego",
+   "pos": "expr."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Qué pide Mateo primero?",
+   "options_es": [
+    "Un pan",
+    "Un café",
+    "Un té"
+   ],
+   "answer": 1,
+   "why_es": "Mateo dice «Kan jeg få en kaffe, takk?»."
+  },
+  {
+   "q_es": "¿Cuánto cuesta el café?",
+   "options_es": [
+    "Veinte",
+    "Diez",
+    "Treinta"
+   ],
+   "answer": 0,
+   "why_es": "Siri dice «Det koster tjue»."
+  },
+  {
+   "q_es": "¿Qué más pide Mateo?",
+   "options_es": [
+    "Otro café",
+    "Leche",
+    "Un pan"
+   ],
+   "answer": 2,
+   "why_es": "Mateo pregunta «Kan jeg også få et brød?»."
+  }
+ ],
+ "phrases": [
+  2,
+  8,
+  5
+ ],
+ "shadow": [
+  2,
+  3,
+  4
+ ],
+ "speak": {
+  "q_no": "Du er på en kafé. Hva vil du ha?",
+  "q_es": "Estás en una cafetería. ¿Qué quieres tomar?",
+  "hint_es": "Empieza con: Kan jeg få…?",
+  "model_no": "Hei! Kan jeg få en kaffe, takk? Og kan jeg også få et brød?",
+  "model_es": "¡Hola! ¿Me pones un café, por favor? ¿Y me pones también un pan?"
+ },
+ "focus_es": "Pedir en la cafetería: Kan jeg få…? · takk · Vær så god!",
+ "new_words": [
+  "Siri",
+  "en kafé",
+  "en kaffe",
+  "å kunne",
+  "å få",
+  "vær så god"
+ ],
+ "id": "ep-004",
+ "n": 4,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:36:44",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 96,
+  "changes": [
+   "Línea 0: añado «på Grünerløkka» (palabra ya conocida) para que el audio sitúe la escena tal como dice el resumen.",
+   "Línea 7: «Velkommen til kafeen!» → «Velkommen til Oslo!»: es la respuesta natural después de «Er du ny i Oslo?»; dar la bienvenida «a la cafetería» suena raro en noruego.",
+   "Glosario: quito «kafeen» (ya no sale en el texto) y añado «Grünerløkka».",
+   "Glosario: «mateo» → «Mateo» con mayúscula, porque es nombre propio.",
+   "Glosario: ajusto el significado de «få» al contexto (recibir, tomar) y el de «det» (eso).",
+   "Reviso el resto: gramática, V2, ortografía, traducciones, preguntas y modelo correctos; mantengo índices, hablantes y las 6 palabras nuevas."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.831,
+   "top2k": 0.873,
+   "rare": [
+    "brødet",
+    "kafé"
+   ]
+  }
+ }
+}

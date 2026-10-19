@@ -1,0 +1,343 @@
+{
+ "title_no": "Første dag på jobben",
+ "title_es": "Primer día de trabajo",
+ "summary_es": "En su primer día en la oficina, Mateo conoce a Lars, que también es diseñador y también empieza a las nueve, y se van juntos a tomar un café.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Klokka er ni. Mateo er ny i Oslo.",
+   "es": "Son las nueve. Mateo es nuevo en Oslo."
+  },
+  {
+   "who": "lars",
+   "no": "Hei! Er du Mateo? Jeg heter Lars.",
+   "es": "¡Hola! ¿Eres Mateo? Me llamo Lars."
+  },
+  {
+   "who": "mateo",
+   "no": "Hei, Lars! Ja, jeg er Mateo.",
+   "es": "¡Hola, Lars! Sí, soy Mateo."
+  },
+  {
+   "who": "lars",
+   "no": "Velkommen! Hva jobber du som?",
+   "es": "¡Bienvenido! ¿De qué trabajas?"
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg jobber som designer. Og du?",
+   "es": "Trabajo de diseñador. ¿Y tú?"
+  },
+  {
+   "who": "lars",
+   "no": "Jeg jobber også som designer!",
+   "es": "¡Yo también trabajo de diseñador!"
+  },
+  {
+   "who": "mateo",
+   "no": "Fint! Begynner du klokka ni?",
+   "es": "¡Qué bien! ¿Empiezas a las nueve?"
+  },
+  {
+   "who": "lars",
+   "no": "Ja, jeg begynner klokka ni. Og du?",
+   "es": "Sí, empiezo a las nueve. ¿Y tú?"
+  },
+  {
+   "who": "mateo",
+   "no": "Jeg begynner også klokka ni. Nå!",
+   "es": "Yo también empiezo a las nueve. ¡Ahora!"
+  },
+  {
+   "who": "lars",
+   "no": "Kom, vi tar en kaffe.",
+   "es": "Venga, vamos a tomar un café."
+  },
+  {
+   "who": "forteller",
+   "no": "Lars og Mateo tar en kaffe. Mateo smiler.",
+   "es": "Lars y Mateo se toman un café. Mateo sonríe."
+  },
+  {
+   "who": "mateo",
+   "no": "Takk, Lars! Det er fint.",
+   "es": "¡Gracias, Lars! Qué bien."
+  }
+ ],
+ "glossary": [
+  {
+   "w": "klokka",
+   "lemma": "ei/en klokke",
+   "es": "la hora (a las)",
+   "pos": "sust."
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "es / son / eres",
+   "pos": "verbo"
+  },
+  {
+   "w": "ni",
+   "lemma": "ni",
+   "es": "nueve",
+   "pos": "núm."
+  },
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "ny",
+   "lemma": "ny",
+   "es": "nuevo",
+   "pos": "adj."
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Oslo",
+   "lemma": "Oslo",
+   "es": "Oslo",
+   "pos": "nombre"
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "heter",
+   "lemma": "å hete",
+   "es": "me llamo",
+   "pos": "verbo"
+  },
+  {
+   "w": "Lars",
+   "lemma": "Lars",
+   "es": "Lars",
+   "pos": "nombre"
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "velkommen",
+   "lemma": "velkommen",
+   "es": "bienvenido",
+   "pos": "expr."
+  },
+  {
+   "w": "hva",
+   "lemma": "hva",
+   "es": "qué",
+   "pos": "pron."
+  },
+  {
+   "w": "jobber",
+   "lemma": "å jobbe",
+   "es": "trabajo / trabajas",
+   "pos": "verbo"
+  },
+  {
+   "w": "som",
+   "lemma": "som",
+   "es": "de, como",
+   "pos": "prep."
+  },
+  {
+   "w": "designer",
+   "lemma": "en designer",
+   "es": "diseñador",
+   "pos": "sust."
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  },
+  {
+   "w": "fint",
+   "lemma": "fin",
+   "es": "bien, qué bien",
+   "pos": "adj."
+  },
+  {
+   "w": "begynner",
+   "lemma": "å begynne",
+   "es": "empiezo / empiezas",
+   "pos": "verbo"
+  },
+  {
+   "w": "nå",
+   "lemma": "nå",
+   "es": "ahora",
+   "pos": "adv."
+  },
+  {
+   "w": "kom",
+   "lemma": "å komme",
+   "es": "ven, venga",
+   "pos": "verbo"
+  },
+  {
+   "w": "vi",
+   "lemma": "vi",
+   "es": "nosotros",
+   "pos": "pron."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "tomamos / toman",
+   "pos": "verbo"
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un",
+   "pos": "det."
+  },
+  {
+   "w": "kaffe",
+   "lemma": "en kaffe",
+   "es": "café",
+   "pos": "sust."
+  },
+  {
+   "w": "smiler",
+   "lemma": "å smile",
+   "es": "sonríe",
+   "pos": "verbo"
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias",
+   "pos": "interj."
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "esto, eso",
+   "pos": "pron."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿De qué trabaja Lars?",
+   "options_es": [
+    "De camarero",
+    "De diseñador",
+    "De profesor"
+   ],
+   "answer": 1,
+   "why_es": "Lars dice: «Jeg jobber også som designer!»"
+  },
+  {
+   "q_es": "¿A qué hora empieza Mateo?",
+   "options_es": [
+    "A las nueve",
+    "A las ocho",
+    "A las diez"
+   ],
+   "answer": 0,
+   "why_es": "Mateo dice: «Jeg begynner også klokka ni.»"
+  },
+  {
+   "q_es": "¿Qué hacen Lars y Mateo al final?",
+   "options_es": [
+    "Van a correr",
+    "Compran pan",
+    "Toman un café"
+   ],
+   "answer": 2,
+   "why_es": "Lars dice «Kom, vi tar en kaffe» y el narrador: «Lars og Mateo tar en kaffe.»"
+  }
+ ],
+ "phrases": [
+  3,
+  7,
+  4
+ ],
+ "shadow": [
+  6,
+  9,
+  8
+ ],
+ "speak": {
+  "q_no": "Hva jobber du som? Begynner du klokka ni?",
+  "q_es": "¿De qué trabajas? ¿Empiezas a las nueve?",
+  "hint_es": "Empieza con: Jeg jobber som… / Jeg begynner klokka…",
+  "model_no": "Jeg jobber som sykepleier. Nei, jeg begynner klokka sju.",
+  "model_es": "Trabajo de enfermera. No, empiezo a las siete."
+ },
+ "focus_es": "Hablar del trabajo: Hva jobber du som? · Jeg jobber som… · Jeg begynner klokka ni",
+ "new_words": [
+  "å jobbe",
+  "som",
+  "en designer",
+  "å begynne",
+  "ei/en klokke",
+  "ni"
+ ],
+ "id": "ep-005",
+ "n": 5,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:38:21",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 93,
+  "changes": [
+   "Línea 10: «tar kaffe» → «tar en kaffe», que es lo más natural para «tomarse un café» y repite la expresión de la línea 9.",
+   "Línea 11: «Fin kaffe!» no es idiomático (se diría «God kaffe!», pero «god» sería la 7.ª palabra nueva). Lo cambio por «Det er fint.», solo con palabras ya conocidas, y ajusto la traducción.",
+   "Glosario: quito la entrada «mateo» repetida y la escribo con mayúscula («Mateo»), porque es nombre propio.",
+   "Glosario: quito «fin» porque ya no aparece suelta. Añado «det», que ahora sí sale en la línea 11.",
+   "Glosario: precisión del significado de «fint» («bien, qué bien»).",
+   "Pregunta 3: actualizo la cita del narrador en why_es para que coincida con el texto nuevo («tar en kaffe»).",
+   "Lo demás está bien: orden V2, inversión en las preguntas, solo presente, 6 palabras nuevas y unas 69 palabras en total. Los índices de phrases y shadow siguen siendo válidos."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.952,
+   "top2k": 0.952,
+   "rare": [
+    "designer"
+   ]
+  }
+ }
+}

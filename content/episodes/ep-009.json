@@ -1,0 +1,428 @@
+{
+ "title_no": "Leiligheten",
+ "title_es": "El piso",
+ "summary_es": "Ingrid sube con Pus a ver el piso nuevo de Mateo: la cocina es pequeña, el cuarto es grande, Pus se sube a la cama y acaban tomando un café en la cocina.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Mateo bor i en ny leilighet på Grünerløkka.",
+   "es": "Mateo vive en un piso nuevo en Grünerløkka."
+  },
+  {
+   "who": "forteller",
+   "no": "Ingrid kommer med Pus.",
+   "es": "Ingrid viene con Pus."
+  },
+  {
+   "who": "ingrid",
+   "no": "Hei, Mateo! Å, fin leilighet!",
+   "es": "¡Hola, Mateo! ¡Ay, qué piso tan bonito!"
+  },
+  {
+   "who": "mateo",
+   "no": "Takk! Velkommen! Det er kjøkkenet.",
+   "es": "¡Gracias! ¡Bienvenida! Esta es la cocina."
+  },
+  {
+   "who": "ingrid",
+   "no": "Kjøkkenet er lite og fint.",
+   "es": "La cocina es pequeña y bonita."
+  },
+  {
+   "who": "mateo",
+   "no": "Ja. Og det er rommet mitt. Det er ikke lite.",
+   "es": "Sí. Y este es mi cuarto. No es pequeño."
+  },
+  {
+   "who": "ingrid",
+   "no": "Nei, rommet ditt er stort!",
+   "es": "¡No, tu cuarto es grande!"
+  },
+  {
+   "who": "mateo",
+   "no": "Ja, og jeg har en stor seng.",
+   "es": "Sí, y tengo una cama grande."
+  },
+  {
+   "who": "ingrid",
+   "no": "Å nei! Pus er på senga!",
+   "es": "¡Ay, no! ¡Pus está en la cama!"
+  },
+  {
+   "who": "mateo",
+   "no": "Ha ha. Pus liker leiligheten min.",
+   "es": "Ja, ja. A Pus le gusta mi piso."
+  },
+  {
+   "who": "mateo",
+   "no": "Vil du ha en kaffe, Ingrid?",
+   "es": "¿Quieres un café, Ingrid?"
+  },
+  {
+   "who": "ingrid",
+   "no": "Ja takk! Vi tar kaffen på kjøkkenet.",
+   "es": "¡Sí, gracias! Nos tomamos el café en la cocina."
+  }
+ ],
+ "glossary": [
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "bor",
+   "lemma": "å bo",
+   "es": "vive",
+   "pos": "verbo"
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un, una",
+   "pos": "det."
+  },
+  {
+   "w": "ny",
+   "lemma": "ny",
+   "es": "nuevo",
+   "pos": "adj."
+  },
+  {
+   "w": "leilighet",
+   "lemma": "en leilighet",
+   "es": "piso",
+   "pos": "sust."
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Grünerløkka",
+   "lemma": "Grünerløkka",
+   "es": "Grünerløkka (barrio)",
+   "pos": "nombre"
+  },
+  {
+   "w": "Ingrid",
+   "lemma": "Ingrid",
+   "es": "Ingrid",
+   "pos": "nombre"
+  },
+  {
+   "w": "kommer",
+   "lemma": "å komme",
+   "es": "viene",
+   "pos": "verbo"
+  },
+  {
+   "w": "med",
+   "lemma": "med",
+   "es": "con",
+   "pos": "prep."
+  },
+  {
+   "w": "Pus",
+   "lemma": "Pus",
+   "es": "Pus (el gato)",
+   "pos": "nombre"
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "å",
+   "lemma": "å",
+   "es": "ay, oh",
+   "pos": "interj."
+  },
+  {
+   "w": "fin",
+   "lemma": "fin",
+   "es": "bonito",
+   "pos": "adj."
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias",
+   "pos": "interj."
+  },
+  {
+   "w": "velkommen",
+   "lemma": "velkommen",
+   "es": "bienvenido/a",
+   "pos": "adj."
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "esto, eso; lo",
+   "pos": "pron."
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "es, está",
+   "pos": "verbo"
+  },
+  {
+   "w": "kjøkkenet",
+   "lemma": "et kjøkken",
+   "es": "la cocina",
+   "pos": "sust."
+  },
+  {
+   "w": "lite",
+   "lemma": "liten",
+   "es": "pequeño/a",
+   "pos": "adj."
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "fint",
+   "lemma": "fin",
+   "es": "bonito/a",
+   "pos": "adj."
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí",
+   "pos": "interj."
+  },
+  {
+   "w": "rommet",
+   "lemma": "et rom",
+   "es": "el cuarto",
+   "pos": "sust."
+  },
+  {
+   "w": "mitt",
+   "lemma": "min",
+   "es": "mi",
+   "pos": "pron."
+  },
+  {
+   "w": "ikke",
+   "lemma": "ikke",
+   "es": "no",
+   "pos": "adv."
+  },
+  {
+   "w": "nei",
+   "lemma": "nei",
+   "es": "no",
+   "pos": "interj."
+  },
+  {
+   "w": "ditt",
+   "lemma": "din",
+   "es": "tu",
+   "pos": "pron."
+  },
+  {
+   "w": "stort",
+   "lemma": "stor",
+   "es": "grande",
+   "pos": "adj."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "har",
+   "lemma": "å ha",
+   "es": "tengo",
+   "pos": "verbo"
+  },
+  {
+   "w": "stor",
+   "lemma": "stor",
+   "es": "grande",
+   "pos": "adj."
+  },
+  {
+   "w": "seng",
+   "lemma": "ei/en seng",
+   "es": "cama",
+   "pos": "sust."
+  },
+  {
+   "w": "senga",
+   "lemma": "ei/en seng",
+   "es": "la cama",
+   "pos": "sust."
+  },
+  {
+   "w": "ha ha",
+   "lemma": "ha ha",
+   "es": "ja, ja",
+   "pos": "interj."
+  },
+  {
+   "w": "liker",
+   "lemma": "å like",
+   "es": "le gusta",
+   "pos": "verbo"
+  },
+  {
+   "w": "leiligheten",
+   "lemma": "en leilighet",
+   "es": "el piso",
+   "pos": "sust."
+  },
+  {
+   "w": "min",
+   "lemma": "min",
+   "es": "mi",
+   "pos": "pron."
+  },
+  {
+   "w": "vil",
+   "lemma": "å ville",
+   "es": "quieres",
+   "pos": "verbo"
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "ha",
+   "lemma": "å ha",
+   "es": "tomar (querer)",
+   "pos": "verbo"
+  },
+  {
+   "w": "kaffe",
+   "lemma": "en kaffe",
+   "es": "café",
+   "pos": "sust."
+  },
+  {
+   "w": "kaffen",
+   "lemma": "en kaffe",
+   "es": "el café",
+   "pos": "sust."
+  },
+  {
+   "w": "vi",
+   "lemma": "vi",
+   "es": "nosotros",
+   "pos": "pron."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "tomamos",
+   "pos": "verbo"
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Cómo es la cocina de Mateo?",
+   "options_es": [
+    "Grande y nueva",
+    "Pequeña y bonita",
+    "Fría y fea"
+   ],
+   "answer": 1,
+   "why_es": "Ingrid dice «Kjøkkenet er lite og fint»."
+  },
+  {
+   "q_es": "¿Dónde se pone Pus?",
+   "options_es": [
+    "En la cocina",
+    "En la cama",
+    "En la calle"
+   ],
+   "answer": 1,
+   "why_es": "Ingrid dice «Pus er på senga!»."
+  },
+  {
+   "q_es": "¿Qué hacen al final?",
+   "options_es": [
+    "Se toman un café en la cocina",
+    "Salen a correr",
+    "Van a la cafetería de Siri"
+   ],
+   "answer": 0,
+   "why_es": "Ingrid dice «Vi tar kaffen på kjøkkenet»."
+  }
+ ],
+ "phrases": [
+  3,
+  7,
+  10
+ ],
+ "shadow": [
+  4,
+  6,
+  8
+ ],
+ "speak": {
+  "q_no": "Har du en stor leilighet?",
+  "q_es": "¿Tienes un piso grande?",
+  "hint_es": "Empieza con: Leiligheten min er… / Jeg har…",
+  "model_no": "Nei, leiligheten min er liten. Jeg har et kjøkken og et rom. Kjøkkenet er fint.",
+  "model_es": "No, mi piso es pequeño. Tengo una cocina y un cuarto. La cocina es bonita."
+ },
+ "focus_es": "Enseñar tu casa: Det er kjøkkenet · Jeg har en stor seng · Rommet er lite / stort",
+ "new_words": [
+  "en leilighet",
+  "et kjøkken",
+  "et rom",
+  "ei/en seng",
+  "stor",
+  "liten"
+ ],
+ "id": "ep-009",
+ "n": 9,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:44:18",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 84,
+  "changes": [
+   "Línea 11: «Vi tar kaffe på kjøkkenet» → «Vi tar kaffen på kjøkkenet»: se refiere al café que Mateo acaba de ofrecer; con la forma definida suena más natural. Actualizado el why_es de la pregunta 3.",
+   "Glosario: añadida la forma «kaffen» (en kaffe, «el café»).",
+   "Glosario: «mateo» → «Mateo»: los nombres propios van con mayúscula.",
+   "Glosario: «det» ahora también significa «lo», por «Det er ikke lite»; «ha» queda como «tomar (querer)», que es lo que significa en «Vil du ha…»."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.864,
+   "top2k": 0.985,
+   "rare": []
+  }
+ }
+}

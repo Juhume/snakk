@@ -1,0 +1,366 @@
+{
+ "title_no": "Det regner",
+ "title_es": "Llueve",
+ "summary_es": "Llueve en Grünerløkka y Mateo se encuentra con Ingrid; hablan de la lluvia y del frío, el gato Pus se moja y al final se van a tomar un café.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Mateo er på Grünerløkka. Det regner.",
+   "es": "Mateo está en Grünerløkka. Llueve."
+  },
+  {
+   "who": "ingrid",
+   "no": "Hei, Mateo! Det regner, ja.",
+   "es": "¡Hola, Mateo! Pues sí, llueve."
+  },
+  {
+   "who": "mateo",
+   "no": "Hei, Ingrid! Ja, og det er kaldt.",
+   "es": "¡Hola, Ingrid! Sí, y hace frío."
+  },
+  {
+   "who": "ingrid",
+   "no": "Liker du regn?",
+   "es": "¿Te gusta la lluvia?"
+  },
+  {
+   "who": "mateo",
+   "no": "Ja, jeg liker regn. Det regner i Bilbao også.",
+   "es": "Sí, me gusta la lluvia. En Bilbao también llueve."
+  },
+  {
+   "who": "ingrid",
+   "no": "Er det kaldt i Bilbao?",
+   "es": "¿Hace frío en Bilbao?"
+  },
+  {
+   "who": "mateo",
+   "no": "Nei, ikke kaldt. Jeg liker ikke når det er kaldt.",
+   "es": "No, frío no. No me gusta cuando hace frío."
+  },
+  {
+   "who": "ingrid",
+   "no": "Velkommen til Norge, Mateo!",
+   "es": "¡Bienvenido a Noruega, Mateo!"
+  },
+  {
+   "who": "forteller",
+   "no": "Pus er i regnet. Pus liker ikke regn.",
+   "es": "Pus está bajo la lluvia. A Pus no le gusta la lluvia."
+  },
+  {
+   "who": "mateo",
+   "no": "Ha ha! Kom, Pus. Det er kaldt nå.",
+   "es": "¡Ja, ja! Ven, Pus. Ahora hace frío."
+  },
+  {
+   "who": "ingrid",
+   "no": "Kom, vi tar en kaffe på kafeen.",
+   "es": "Venga, vamos a tomar un café a la cafetería."
+  },
+  {
+   "who": "mateo",
+   "no": "Ja takk! Jeg liker kaffe.",
+   "es": "¡Sí, gracias! Me gusta el café."
+  }
+ ],
+ "glossary": [
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "está / es / hace",
+   "pos": "verbo"
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Grünerløkka",
+   "lemma": "Grünerløkka",
+   "es": "Grünerløkka (barrio)",
+   "pos": "nombre"
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "(sujeto impersonal)",
+   "pos": "pron."
+  },
+  {
+   "w": "regner",
+   "lemma": "å regne",
+   "es": "llueve",
+   "pos": "verbo"
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí / pues sí",
+   "pos": "interj."
+  },
+  {
+   "w": "Ingrid",
+   "lemma": "Ingrid",
+   "es": "Ingrid",
+   "pos": "nombre"
+  },
+  {
+   "w": "og",
+   "lemma": "og",
+   "es": "y",
+   "pos": "conj."
+  },
+  {
+   "w": "kaldt",
+   "lemma": "kald",
+   "es": "frío",
+   "pos": "adj."
+  },
+  {
+   "w": "liker",
+   "lemma": "å like",
+   "es": "gusta(r)",
+   "pos": "verbo"
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "regn",
+   "lemma": "et regn",
+   "es": "lluvia",
+   "pos": "sust."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "i",
+   "lemma": "i",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "Bilbao",
+   "lemma": "Bilbao",
+   "es": "Bilbao (ciudad)",
+   "pos": "nombre"
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  },
+  {
+   "w": "nei",
+   "lemma": "nei",
+   "es": "no",
+   "pos": "interj."
+  },
+  {
+   "w": "ikke",
+   "lemma": "ikke",
+   "es": "no (negación)",
+   "pos": "adv."
+  },
+  {
+   "w": "når",
+   "lemma": "når",
+   "es": "cuando",
+   "pos": "conj."
+  },
+  {
+   "w": "velkommen",
+   "lemma": "velkommen",
+   "es": "bienvenido",
+   "pos": "adj."
+  },
+  {
+   "w": "til",
+   "lemma": "til",
+   "es": "a",
+   "pos": "prep."
+  },
+  {
+   "w": "Norge",
+   "lemma": "Norge",
+   "es": "Noruega",
+   "pos": "nombre"
+  },
+  {
+   "w": "Pus",
+   "lemma": "Pus",
+   "es": "Pus (el gato)",
+   "pos": "nombre"
+  },
+  {
+   "w": "regnet",
+   "lemma": "et regn",
+   "es": "la lluvia",
+   "pos": "sust."
+  },
+  {
+   "w": "ha",
+   "lemma": "ha ha",
+   "es": "ja, ja (risa)",
+   "pos": "interj."
+  },
+  {
+   "w": "kom",
+   "lemma": "å komme",
+   "es": "ven / venga",
+   "pos": "verbo"
+  },
+  {
+   "w": "nå",
+   "lemma": "nå",
+   "es": "ahora",
+   "pos": "adv."
+  },
+  {
+   "w": "vi",
+   "lemma": "vi",
+   "es": "nosotros",
+   "pos": "pron."
+  },
+  {
+   "w": "tar",
+   "lemma": "å ta",
+   "es": "tomamos",
+   "pos": "verbo"
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un",
+   "pos": "det."
+  },
+  {
+   "w": "kaffe",
+   "lemma": "en kaffe",
+   "es": "café",
+   "pos": "sust."
+  },
+  {
+   "w": "kafeen",
+   "lemma": "en kafé",
+   "es": "la cafetería",
+   "pos": "sust."
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias",
+   "pos": "interj."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Qué tiempo hace en Grünerløkka?",
+   "options_es": [
+    "Hace sol y calor",
+    "Llueve y hace frío",
+    "Nieva"
+   ],
+   "answer": 1,
+   "why_es": "«Det regner» y «det er kaldt»."
+  },
+  {
+   "q_es": "¿A Mateo le gusta la lluvia?",
+   "options_es": [
+    "Sí",
+    "No",
+    "No lo dice"
+   ],
+   "answer": 0,
+   "why_es": "Mateo dice: «Ja, jeg liker regn»."
+  },
+  {
+   "q_es": "¿Qué no le gusta a Pus?",
+   "options_es": [
+    "El café",
+    "Mateo",
+    "La lluvia"
+   ],
+   "answer": 2,
+   "why_es": "El narrador dice: «Pus liker ikke regn»."
+  }
+ ],
+ "phrases": [
+  4,
+  6,
+  2
+ ],
+ "shadow": [
+  3,
+  7,
+  11
+ ],
+ "speak": {
+  "q_no": "Liker du regn?",
+  "q_es": "¿Te gusta la lluvia?",
+  "hint_es": "Empieza con: Ja, jeg liker… / Nei, jeg liker ikke…",
+  "model_no": "Ja, jeg liker regn. Jeg kommer fra Sevilla. Jeg liker ikke når det er kaldt.",
+  "model_es": "Sí, me gusta la lluvia. Soy de Sevilla. No me gusta cuando hace frío."
+ },
+ "focus_es": "El tiempo y lo que te gusta: Det regner · Det er (ikke) kaldt · Jeg liker (ikke)…",
+ "new_words": [
+  "å like",
+  "ikke",
+  "kald",
+  "et regn",
+  "nei",
+  "når"
+ ],
+ "id": "ep-006",
+ "n": 6,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:40:09",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 97,
+  "changes": [
+   "Línea 6: «Jeg liker ikke kaldt» suena forzado en noruego (falta un sustantivo); ahora es «Jeg liker ikke når det er kaldt», que repite la pauta «det er kaldt». Además, «Nei, ikke kaldt» responde de forma natural y la línea se queda en 10 palabras.",
+   "Línea 7: «Nei, jeg liker ikke kaldt» no sirve para decir «a mí tampoco» (haría falta «Ikke jeg heller», y «heller» pasaría del límite de palabras nuevas). La cambio por «Velkommen til Norge, Mateo!», que solo usa palabras conocidas, tiene gracia y sigue siendo una frase corta para repetir en voz alta.",
+   "Glosario: añado når, velkommen, til y Norge. La risa queda como forma «ha» con lema «ha ha».",
+   "new_words: añado «når». Quedan 6 palabras nuevas, justo el máximo permitido.",
+   "Traducciones de las líneas 6 y 7 y el summary_es ajustados; ya no se dice que Pus sea la causa de ir a tomar café.",
+   "focus_es acortado a una sola línea con las pautas."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.803,
+   "top2k": 0.939,
+   "rare": [
+    "kafeen"
+   ]
+  }
+ }
+}

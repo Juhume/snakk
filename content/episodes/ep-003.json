@@ -1,0 +1,307 @@
+{
+ "title_no": "På butikken",
+ "title_es": "En la tienda",
+ "summary_es": "Mateo hace su primera compra en Grünerløkka: pide un pan, pregunta cuánto cuesta y se encuentra con Ingrid, que también quiere uno.",
+ "lines": [
+  {
+   "who": "forteller",
+   "no": "Mateo er på butikken. Han vil ha brød.",
+   "es": "Mateo está en la tienda. Quiere pan."
+  },
+  {
+   "who": "andre_m",
+   "no": "Hei! Hva vil du ha?",
+   "es": "¡Hola! ¿Qué quieres?"
+  },
+  {
+   "who": "mateo",
+   "no": "Hei! Jeg vil ha et brød, takk.",
+   "es": "¡Hola! Quiero un pan, por favor."
+  },
+  {
+   "who": "andre_m",
+   "no": "Ja, et brød.",
+   "es": "Vale, un pan."
+  },
+  {
+   "who": "mateo",
+   "no": "Hva koster brødet?",
+   "es": "¿Cuánto cuesta el pan?"
+  },
+  {
+   "who": "andre_m",
+   "no": "Det koster tjue.",
+   "es": "Cuesta veinte."
+  },
+  {
+   "who": "forteller",
+   "no": "Det kommer en nabo. Det er Ingrid.",
+   "es": "Llega una vecina. Es Ingrid."
+  },
+  {
+   "who": "ingrid",
+   "no": "Hei, Mateo! Hva vil du ha?",
+   "es": "¡Hola, Mateo! ¿Qué vas a llevar?"
+  },
+  {
+   "who": "mateo",
+   "no": "Hei, Ingrid! Jeg vil ha et brød. Det koster tjue.",
+   "es": "¡Hola, Ingrid! Quiero un pan. Cuesta veinte."
+  },
+  {
+   "who": "ingrid",
+   "no": "Fint! Jeg vil også ha et brød.",
+   "es": "¡Bien! Yo también quiero un pan."
+  },
+  {
+   "who": "andre_m",
+   "no": "Tjue, takk. Ha det!",
+   "es": "Veinte, gracias. ¡Adiós!"
+  },
+  {
+   "who": "mateo",
+   "no": "Takk! Ha det!",
+   "es": "¡Gracias! ¡Adiós!"
+  }
+ ],
+ "glossary": [
+  {
+   "w": "Mateo",
+   "lemma": "Mateo",
+   "es": "Mateo",
+   "pos": "nombre"
+  },
+  {
+   "w": "er",
+   "lemma": "å være",
+   "es": "está, es",
+   "pos": "verbo"
+  },
+  {
+   "w": "på",
+   "lemma": "på",
+   "es": "en",
+   "pos": "prep."
+  },
+  {
+   "w": "butikken",
+   "lemma": "en butikk",
+   "es": "la tienda",
+   "pos": "sust."
+  },
+  {
+   "w": "han",
+   "lemma": "han",
+   "es": "él",
+   "pos": "pron."
+  },
+  {
+   "w": "vil",
+   "lemma": "å ville",
+   "es": "quiere(s)",
+   "pos": "verbo"
+  },
+  {
+   "w": "ha",
+   "lemma": "å ha",
+   "es": "tener (vil ha: querer)",
+   "pos": "verbo"
+  },
+  {
+   "w": "brød",
+   "lemma": "et brød",
+   "es": "pan",
+   "pos": "sust."
+  },
+  {
+   "w": "hei",
+   "lemma": "hei",
+   "es": "hola",
+   "pos": "interj."
+  },
+  {
+   "w": "hva",
+   "lemma": "hva",
+   "es": "qué; cuánto (hva koster)",
+   "pos": "pron."
+  },
+  {
+   "w": "du",
+   "lemma": "du",
+   "es": "tú",
+   "pos": "pron."
+  },
+  {
+   "w": "jeg",
+   "lemma": "jeg",
+   "es": "yo",
+   "pos": "pron."
+  },
+  {
+   "w": "et",
+   "lemma": "et",
+   "es": "un (neutro)",
+   "pos": "det."
+  },
+  {
+   "w": "takk",
+   "lemma": "takk",
+   "es": "gracias, por favor",
+   "pos": "interj."
+  },
+  {
+   "w": "ja",
+   "lemma": "ja",
+   "es": "sí, vale",
+   "pos": "interj."
+  },
+  {
+   "w": "koster",
+   "lemma": "å koste",
+   "es": "cuesta",
+   "pos": "verbo"
+  },
+  {
+   "w": "brødet",
+   "lemma": "et brød",
+   "es": "el pan",
+   "pos": "sust."
+  },
+  {
+   "w": "det",
+   "lemma": "det",
+   "es": "eso; (impersonal); ha det: adiós",
+   "pos": "pron."
+  },
+  {
+   "w": "tjue",
+   "lemma": "tjue",
+   "es": "veinte",
+   "pos": "núm."
+  },
+  {
+   "w": "kommer",
+   "lemma": "å komme",
+   "es": "llega",
+   "pos": "verbo"
+  },
+  {
+   "w": "en",
+   "lemma": "en",
+   "es": "un, una",
+   "pos": "det."
+  },
+  {
+   "w": "nabo",
+   "lemma": "en nabo",
+   "es": "vecina, vecino",
+   "pos": "sust."
+  },
+  {
+   "w": "Ingrid",
+   "lemma": "Ingrid",
+   "es": "Ingrid",
+   "pos": "nombre"
+  },
+  {
+   "w": "fint",
+   "lemma": "fin",
+   "es": "¡bien!",
+   "pos": "adj."
+  },
+  {
+   "w": "også",
+   "lemma": "også",
+   "es": "también",
+   "pos": "adv."
+  }
+ ],
+ "questions": [
+  {
+   "q_es": "¿Qué quiere comprar Mateo?",
+   "options_es": [
+    "Un pan",
+    "Un café",
+    "Comida para el gato"
+   ],
+   "answer": 0,
+   "why_es": "Mateo dice: «Jeg vil ha et brød, takk.»"
+  },
+  {
+   "q_es": "¿Cuánto cuesta el pan?",
+   "options_es": [
+    "Diez",
+    "Veinte",
+    "Treinta"
+   ],
+   "answer": 1,
+   "why_es": "El cajero dice: «Det koster tjue.»"
+  },
+  {
+   "q_es": "¿Qué quiere Ingrid?",
+   "options_es": [
+    "Nada",
+    "Un gato",
+    "Un pan también"
+   ],
+   "answer": 2,
+   "why_es": "Ingrid dice: «Jeg vil også ha et brød.»"
+  }
+ ],
+ "phrases": [
+  2,
+  4,
+  9
+ ],
+ "shadow": [
+  1,
+  4,
+  5
+ ],
+ "speak": {
+  "q_no": "Hva vil du ha på butikken?",
+  "q_es": "¿Qué quieres comprar en la tienda?",
+  "hint_es": "Empieza con: Jeg vil ha…",
+  "model_no": "Jeg vil ha et brød, takk. Hva koster det?",
+  "model_es": "Quiero un pan, por favor. ¿Cuánto cuesta?"
+ },
+ "focus_es": "Comprar: Jeg vil ha et brød · Hva koster…? · Det koster tjue",
+ "new_words": [
+  "en butikk",
+  "å ville",
+  "å ha",
+  "et brød",
+  "å koste",
+  "tjue"
+ ],
+ "id": "ep-003",
+ "n": 3,
+ "meta": {
+  "level": "A1",
+  "ts": "2026-10-19T22:35:02",
+  "writer": [
+   "claude-opus-5-5"
+  ],
+  "editor": [
+   "claude-opus-5-5"
+  ],
+  "secs": 86,
+  "changes": [
+   "Había 7 palabras nuevas y el máximo es 6. Cambio «Hvor mye koster brødet?» por «Hva koster brødet?», que es igual de natural y además muy frecuente. Así «mye» deja de ser palabra nueva y se quitan del glosario «mye» y «hvor».",
+   "«Et brød. Ja.» → «Ja, et brød.»: así lo diría un dependiente noruego.",
+   "«Brødet koster tjue.» → «Det koster tjue.»: es más natural porque no repite el sustantivo y coincide con la frase de Mateo y con el foco.",
+   "«Jeg vil ha et brød også» → «Jeg vil også ha et brød»: «også» va en la posición estándar, justo detrás del verbo conjugado. Es mejor modelo para un A1. Actualizados la traducción de la línea 3 y el «why_es» de las preguntas 2 y 3.",
+   "Respuesta modelo: quito «fisk», que no se conoce. Ahora usa solo palabras conocidas y repite la pauta del episodio: «Jeg vil ha et brød, takk. Hva koster det?».",
+   "Glosario: «hva» explica también el sentido de «cuánto» en «hva koster», «det» incluye «ha det», y «fint» se traduce como «¡bien!». Los nombres propios van con mayúscula.",
+   "Foco actualizado a «Hva koster…?». Ojo: la biblia de la serie propone «Hvor mye koster…?» para este episodio, que puede quedar para más adelante."
+  ],
+  "warnings": [],
+  "coverage": {
+   "top1k": 0.774,
+   "top2k": 0.839,
+   "rare": [
+    "brødet"
+   ]
+  }
+ }
+}

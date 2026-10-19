@@ -1,0 +1,311 @@
+{
+ "id": "diagnostico-3",
+ "n": 3,
+ "bands": [
+  [
+   1,
+   500
+  ],
+  [
+   501,
+   1500
+  ],
+  [
+   1501,
+   3000
+  ],
+  [
+   3001,
+   6000
+  ],
+  [
+   6001,
+   12000
+  ]
+ ],
+ "words": [
+  {
+   "w": "mat",
+   "es": "comida",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "hemmelighet",
+   "es": "secreto",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "smør",
+   "es": "mantequilla",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "navn",
+   "es": "nombre",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "kulde",
+   "es": "frío",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "fjekke",
+   "real": false
+  },
+  {
+   "w": "bremse",
+   "es": "frenar",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "knøpsel",
+   "real": false
+  },
+  {
+   "w": "tolv",
+   "es": "doce",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "stol",
+   "es": "silla",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "snart",
+   "es": "pronto",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "glad",
+   "es": "contento",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "besøk",
+   "es": "visita",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "brodle",
+   "real": false
+  },
+  {
+   "w": "hente",
+   "es": "ir a buscar, recoger",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "krangel",
+   "es": "discusión, pelea",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "smerte",
+   "es": "dolor",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "dikt",
+   "es": "poema",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "redning",
+   "es": "rescate",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "skjølte",
+   "real": false
+  },
+  {
+   "w": "lukt",
+   "es": "olor",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "leilighet",
+   "es": "piso, apartamento",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "smøre",
+   "es": "untar",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "oversette",
+   "es": "traducir",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "utforske",
+   "es": "explorar",
+   "band": 4,
+   "real": true
+  },
+  {
+   "w": "trøvik",
+   "real": false
+  },
+  {
+   "w": "soloppgang",
+   "es": "amanecer",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "dessverre",
+   "es": "desafortunadamente",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "bror",
+   "es": "hermano",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "etasje",
+   "es": "planta (de un edificio)",
+   "band": 2,
+   "real": true
+  },
+  {
+   "w": "vralde",
+   "real": false
+  },
+  {
+   "w": "gjumre",
+   "real": false
+  },
+  {
+   "w": "alene",
+   "es": "solo",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "kanskje",
+   "es": "quizás",
+   "band": 0,
+   "real": true
+  },
+  {
+   "w": "strøvel",
+   "real": false
+  },
+  {
+   "w": "kjeks",
+   "es": "galleta",
+   "band": 3,
+   "real": true
+  },
+  {
+   "w": "kjøpe",
+   "es": "comprar",
+   "band": 1,
+   "real": true
+  },
+  {
+   "w": "tvarme",
+   "real": false
+  },
+  {
+   "w": "sprølle",
+   "real": false
+  },
+  {
+   "w": "mareritt",
+   "es": "pesadilla",
+   "band": 2,
+   "real": true
+  }
+ ],
+ "listening": [
+  {
+   "level": "A1",
+   "who": "tutor",
+   "no": "Hei, jeg heter Jonas. Jeg er lærer.",
+   "es": "Hola, me llamo Jonas. Soy profesor.",
+   "q_es": "¿En qué trabaja Jonas?",
+   "options_es": [
+    "Es médico",
+    "Es profesor",
+    "Es cocinero"
+   ],
+   "answer": 1,
+   "speed": 1.1
+  },
+  {
+   "level": "A1",
+   "who": "tutor",
+   "no": "Broren min bor i Tromsø. Han har en hund.",
+   "es": "Mi hermano vive en Tromsø. Tiene un perro.",
+   "q_es": "¿Dónde vive el hermano?",
+   "options_es": [
+    "En Tromsø",
+    "En Oslo",
+    "En Stavanger"
+   ],
+   "answer": 0,
+   "speed": 1.1
+  },
+  {
+   "level": "A2",
+   "who": "tutor",
+   "no": "Jeg lærer å spille gitar. Jeg øver i tretti minutter hver kveld. Naboen min synes at det er litt for høyt.",
+   "es": "Estoy aprendiendo a tocar la guitarra. Practico treinta minutos cada noche. A mi vecino le parece que suena un poco demasiado alto.",
+   "q_es": "¿Qué opina el vecino?",
+   "options_es": [
+    "Que toca muy bien",
+    "Que debería practicar más",
+    "Que hace demasiado ruido"
+   ],
+   "answer": 2,
+   "speed": 1.0
+  },
+  {
+   "level": "B1",
+   "who": "tutor",
+   "no": "Vi flyttet inn i en ny leilighet forrige måned. Den ligger i fjerde etasje, og det er ingen heis, så det var tungt å bære alle møblene opp. Noen kolleger kom og hjalp oss, og etterpå spanderte vi kaffe og kake på dem. Nå er nesten alt pakket ut. Bare bøkene står fortsatt i esker i gangen.",
+   "es": "Nos mudamos a un piso nuevo el mes pasado. Está en la cuarta planta y no hay ascensor, así que fue duro subir todos los muebles. Unos compañeros vinieron a ayudarnos y después los invitamos a café y tarta. Ya casi todo está desempaquetado. Solo los libros siguen en cajas en el pasillo.",
+   "q_es": "¿Qué falta todavía por desempaquetar?",
+   "options_es": [
+    "La ropa",
+    "Los platos",
+    "Los libros"
+   ],
+   "answer": 2,
+   "speed": 1.0
+  }
+ ],
+ "speaking": {
+  "q_no": "Hei! Fortell litt om deg selv. Hva heter du, hvor kommer du fra, hvor bor du, og hva jobber du med?",
+  "q_es": "Cuéntame un poco de ti: cómo te llamas, de dónde eres, dónde vives y en qué trabajas.",
+  "limit": 45
+ }
+}
