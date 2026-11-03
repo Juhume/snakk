@@ -1,0 +1,64 @@
+/* Medida sellada: un solo objeto en el centro de la pantalla, siempre en el mismo sitio. Solo tokens de styles.css. */
+[data-c="medida"] { --c: var(--core); }
+.md-center { text-align: center; }
+.md-center > .btn { margin-left: auto; margin-right: auto; }
+/* lo hecho, en el color de la prueba: en verde parecería un acierto y aquí no hay nota */
+.md-dots { flex-wrap: wrap; }
+.md-dots i.ok { background: var(--c); }
+.md-top { min-height: 24px; display: flex; align-items: center; justify-content: center; }
+
+.md-stage { position: relative; width: 200px; height: 200px; margin: min(11vh, 96px) auto 8px; display: grid; place-items: center; }
+.md-guion + .md-stage { margin-top: 28px; }
+.md-ring { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); pointer-events: none; }
+.md-ring circle { fill: none; stroke-width: 3; }
+.md-ring .bg { stroke: var(--surface-2); }
+.md-ring .fg { stroke: var(--c); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; animation: md-fill linear forwards; }
+.md-stage[data-fase="rec"] .md-ring .fg { stroke: var(--bad); animation-name: md-empty; stroke-dashoffset: 0; }
+@keyframes md-fill { to { stroke-dashoffset: 0; } }
+@keyframes md-empty { to { stroke-dashoffset: 100; } }
+
+.md-hear, .md-wait { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; }
+.md-hear { color: var(--c); background: color-mix(in srgb, var(--c) 12%, transparent); animation: md-pulse 1.4s ease-in-out infinite; }
+.md-wait { color: var(--ink-3); background: var(--surface-2); }
+.md-hear svg, .md-wait svg { width: 44px; height: 44px; }
+@keyframes md-pulse { 50% { transform: scale(1.09); } }
+
+.md-rec {
+  --lv: 0; width: 120px; height: 120px; border-radius: 50%; border: 0; background: var(--bad); color: #fff; display: grid; place-items: center;
+  box-shadow: 0 0 0 calc(var(--lv) * 30px) color-mix(in srgb, var(--bad) 26%, transparent); transition: box-shadow .08s linear;
+}
+.md-rec svg { width: 34px; height: 34px; }
+.md-secs { min-height: 24px; }
+
+.md-lock { width: 84px; height: 84px; margin: 24px auto 6px; border-radius: 50%; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 12%, transparent); }
+.md-lock svg { width: 38px; height: 38px; }
+.md-link { display: inline-block; padding: 12px; text-decoration: none; }
+
+.md-partes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 18px 0 6px; }
+.md-partes > div { display: flex; flex-direction: column; align-items: center; gap: 4px; color: var(--ink-2); }
+.md-partes svg { width: 26px; height: 26px; color: var(--c); }
+.md-partes b { font-size: 13px; font-weight: 600; }
+.md-partes span { font-size: 12px; color: var(--ink-3); }
+
+.md-oir { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 8px 0 6px; }
+.md-oir .bigplay[disabled] { background: var(--surface-2); color: var(--ink-3); box-shadow: none; }
+.md-plays { justify-content: center; }
+.md-plays i { background: var(--c); }
+.md-bar { width: 70%; height: 4px; border-radius: 2px; background: var(--surface-2); overflow: hidden; }
+.md-bar i { display: block; height: 100%; width: 100%; background: var(--c); transform-origin: left; animation: md-bar linear forwards; }
+@keyframes md-bar { from { transform: scaleX(0); } }
+
+.md-dict { text-align: center; font-size: 19px; min-height: 52px; }
+.md-dict:focus, input.answer.md-dict:focus { border-color: var(--c); }
+.md-keys { display: grid; grid-template-columns: repeat(3, 1fr) 1.4fr; gap: 8px; }
+.md-key { min-height: 52px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--surface); font-size: 20px; font-weight: 600; }
+.md-next { min-height: 52px; padding: 0; }
+.md-next svg { transform: rotate(180deg); }
+
+.md-guion { list-style: none; counter-reset: g; margin: 10px auto 0; padding: 0; max-width: 300px; text-align: left; display: flex; flex-direction: column; gap: 10px; }
+.md-guion li { counter-increment: g; display: flex; align-items: center; gap: 12px; font-size: 16px; }
+.md-guion li::before { content: counter(g); width: 26px; height: 26px; border-radius: 50%; flex: none; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: var(--c); background: color-mix(in srgb, var(--c) 12%, transparent); }
+.md-stage .recbtn { margin: 0; width: 120px; height: 120px; }
+.md-stage .recbtn svg { width: 40px; height: 40px; }
+
+.md-tiles .tile:first-child { grid-column: 1 / -1; }
