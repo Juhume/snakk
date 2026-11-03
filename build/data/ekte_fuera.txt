@@ -1,0 +1,158 @@
+# Repaso a mano del banco de habla real. Se leyeron las transcripciones de TODOS los candidatos (1.033, antes de
+# elegir), porque la lista de palabras de ekte_candidatos.py solo ve lo que ya se espera. Un id por línea y su
+# motivo; «prefijo*» saca un episodio entero. Sin oír el audio: lo que no diga la transcripción no se ve aquí.
+
+# Un episodio entero: coerción en psiquiatría (camas con correas, aislamiento). Sus frases neutras se pierden con él.
+50f-16_* tema: coerción en psiquiatría
+
+# tema: encierro y disciplina
+nb-13_1250949-1258334 tema: encierro y disciplina
+nb-13_2844509-2848981 tema: encierro y disciplina
+nb-13_3188933-3193630 tema: encierro y disciplina
+
+# tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_0186460-0188870 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_0205918-0211280 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_0733360-0740743 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_0780386-0786948 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_0894871-0900410 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1219610-1222380 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1234280-1237180 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1254990-1257550 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1282180-1286081 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1294290-1298700 tema: tortura, hoguera, víctimas de los procesos de brujería
+50f-32_1540670-1547000 tema: tortura, hoguera, víctimas de los procesos de brujería
+
+# tema: muertes en el salto BASE y sufrimiento
+50f-18_0089193-0094840 tema: muertes en el salto BASE y sufrimiento
+50f-18_0094840-0102246 tema: muertes en el salto BASE y sufrimiento
+50f-18_0102246-0104480 tema: muertes en el salto BASE y sufrimiento
+50f-18_0679138-0683801 tema: muertes en el salto BASE y sufrimiento
+50f-18_1353339-1357636 tema: muertes en el salto BASE y sufrimiento
+
+# tema: alcohol y pueblo sami, estereotipo
+50f-25_1090214-1096750 tema: alcohol y pueblo sami, estereotipo
+50f-25_1122420-1129472 tema: alcohol y pueblo sami, estereotipo
+
+# tema: chiste sobre los sami, polémica
+nb-29_1565273-1568553 tema: chiste sobre los sami, polémica
+nb-29_1643386-1645740 tema: chiste sobre los sami, polémica
+nb-29_1782126-1786406 tema: chiste sobre los sami, polémica
+
+# tema: infecciones íntimas
+50f-15_1143753-1149105 tema: infecciones íntimas
+
+# tema: experimentos con animales
+50f-15_0900600-0906373 tema: experimentos con animales
+nb-28_1248950-1256492 tema: experimentos con animales
+
+# tema: drogas
+nb-3_1879281-1885796 tema: drogas
+
+# tema: rapto de una novia
+nb-4_5853855-5858430 tema: rapto de una novia
+nb-4_5858430-5862700 tema: rapto de una novia
+
+# tema: esclavos
+nb-4_2239920-2245305 tema: esclavos
+nb-4_2271420-2274170 tema: esclavos
+
+# sexual o casi
+nb-4_6986980-6990408 sexual o casi
+nb-23_1870492-1872855 sexual o casi
+
+# tema: muerte y enfermedad
+50f-17_0893813-0897069 tema: muerte y enfermedad
+nb-5_1629095-1632900 tema: muerte y enfermedad
+nb-5_1718306-1722940 tema: muerte y enfermedad
+nb-5_2252173-2254113 tema: muerte y enfermedad
+nb-21_2524130-2531036 tema: muerte y enfermedad
+nb-24_0773400-0778620 tema: muerte y enfermedad
+nb-24_2203825-2211045 tema: muerte y enfermedad
+nb-24_2211045-2213040 tema: muerte y enfermedad
+nb-28_2082500-2087005 tema: muerte y enfermedad
+nb-4_2076864-2078520 tema: muerte y enfermedad
+
+# vida privada de una persona o de su familia
+tr-31_0189970-0196270 vida privada de una persona o de su familia
+tr-31_1198305-1205375 vida privada de una persona o de su familia
+
+# lectura de un texto antiguo, no es habla espontánea
+50f-32_0862660-0866590 lectura de un texto antiguo, no es habla espontánea
+50f-32_1870058-1877540 lectura de un texto antiguo, no es habla espontánea
+50f-32_1889162-1893770 lectura de un texto antiguo, no es habla espontánea
+nb-21_1097100-1101520 lectura de un texto antiguo, no es habla espontánea
+nb-21_1640864-1647900 lectura de un texto antiguo, no es habla espontánea
+nb-21_1647900-1653186 lectura de un texto antiguo, no es habla espontánea
+
+# frase cortada: no se entiende sola
+50f-6_0568344-0570095 frase cortada: no se entiende sola
+50f-9_0289255-0293610 frase cortada: no se entiende sola
+50f-9_0426340-0431860 frase cortada: no se entiende sola
+50f-9_0787196-0790058 frase cortada: no se entiende sola
+50f-17_1001938-1003522 frase cortada: no se entiende sola
+50f-17_1557899-1564882 frase cortada: no se entiende sola
+50f-18_1590500-1594751 frase cortada: no se entiende sola
+nb-2_0309900-0312450 frase cortada: no se entiende sola
+nb-2_0312450-0317700 frase cortada: no se entiende sola
+nb-3_2588937-2591016 frase cortada: no se entiende sola
+nb-4_3774360-3776890 frase cortada: no se entiende sola
+nb-12_0946388-0952841 frase cortada: no se entiende sola
+nb-13_1861500-1864169 frase cortada: no se entiende sola
+nb-20_1271742-1277400 frase cortada: no se entiende sola
+nb-21_2325514-2328248 frase cortada: no se entiende sola
+nb-29_1322340-1324766 frase cortada: no se entiende sola
+nb-30_0787985-0791058 frase cortada: no se entiende sola
+nb-30_0838405-0845181 frase cortada: no se entiende sola
+nb-30_1185380-1188783 frase cortada: no se entiende sola
+nb-35_0896400-0900370 frase cortada: no se entiende sola
+tr-31_1044359-1047165 frase cortada: no se entiende sola
+nb-5_3182230-3186960 frase cortada: no se entiende sola
+
+# no se entiende fuera de contexto
+nb-3_2893250-2897015 no se entiende fuera de contexto
+nb-29_1963153-1965160 no se entiende fuera de contexto
+nb-33_0701905-0707920 no se entiende fuera de contexto
+nb-35_0403460-0406550 no se entiende fuera de contexto
+
+# solo muletillas
+50f-11_1500980-1503380 solo muletillas
+50f-14_1259397-1261124 solo muletillas
+nb-13_0765560-0767160 solo muletillas
+tr-31_0125176-0127157 solo muletillas
+
+# no se entiende sola, según la traducción (ekte_traduce.py); leídas una a una: se está de acuerdo con todas
+50f-17_0331094-0334096 no se entiende sola: Falta lo que piensa realmente
+50f-34_0537840-0539980 no se entiende sola: Falta el verbo inicial; cortada
+50f-34_1060180-1065050 no se entiende sola: Fragmento sin verbo principal claro
+nb-13_1108050-1115387 no se entiende sola: Arranques mezclados, tramo sin sentido
+nb-13_1772530-1774855 no se entiende sola: Dos arranques, gramática rota
+nb-20_0759473-0764296 no se entiende sola: Arranque roto, mezcla dos ideas
+nb-21_1220920-1224410 no se entiende sola: mezcla dos arranques de frase
+nb-24_1041829-1045787 no se entiende sola: Falta el arranque de la frase
+nb-29_1168395-1174446 no se entiende sola: Cortada al final, falta el resto
+nb-29_1560460-1565273 no se entiende sola: Cortada al final, falta el resto
+nb-2_0531920-0536420 no se entiende sola: Arranques mezclados y sintaxis rota
+nb-2_1000740-1004230 no se entiende sola: Subordinada sin oración principal
+nb-2_1027050-1031740 no se entiende sola: Falta el inicio de frase
+nb-30_1003600-1010050 no se entiende sola: Mezcla dos arranques, sentido confuso
+nb-35_1036230-1040349 no se entiende sola: Falta el inicio de frase
+nb-3_0833831-0835452 no se entiende sola: Falta el sujeto, frase cortada
+nb-3_1082900-1088875 no se entiende sola: Final suelto, idea sin terminar
+nb-3_1088875-1091518 no se entiende sola: Arranques mezclados, falta el referente
+nb-3_2551623-2555700 no se entiende sola: Arranques mezclados, sentido poco claro
+nb-4_2075123-2076864 no se entiende sola: Falta el sujeto al principio
+nb-4_2811080-2813850 no se entiende sola: Condicional sin terminar, frase cortada
+nb-4_4000715-4002750 no se entiende sola: Sentido confuso, parece mal segmentada
+nb-4_4994350-4997870 no se entiende sola: final colgado, sentido poco claro
+tr-31_0954378-0958959 no se entiende sola: Falta el final: «å gjøre»
+
+# leídas las traducciones
+nb-21_1043233-1045380 el «er» del corpus es un titubeo; el reconocedor no lo oye y Øret lo pondría de hueco
+nb-3_3330620-3332968 sentido dudoso y el reconocedor no oye el final
+nb-21_2953740-2955360 la traducción sale forzada: no se sabe de qué habla
+nb-24_0111848-0113517 «han levde uoverskuelig» no significa nada claro fuera de contexto
+
+# titubeo escrito como palabra, sin el % del corpus
+tr-31_0687648-0690110 titubeo sin marcar en el corpus
+nb-19_1594860-1601630 titubeo sin marcar en el corpus
