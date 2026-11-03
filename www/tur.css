@@ -1,0 +1,12 @@
+/* El Tur. Solo tokens de styles.css, para que valga en cualquier dirección visual. */
+[data-c="tur"] { --c: var(--listening); }
+.tu-inner { display: flex; flex-direction: column; gap: 14px; padding-top: 5vh; }
+.tu-time { display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-3); font-variant-numeric: tabular-nums; margin-top: 14px; }
+.tu-bar { display: flex; gap: 3px; }
+.tu-bar i { display: block; height: 8px; min-width: 6px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.tu-bar b { display: block; height: 100%; background: var(--c); }
+.tu-secs { display: grid; margin-top: 6px; }
+.tu-secs button { border: 0; background: none; min-height: 44px; text-align: left; font: 500 16px var(--sans); color: var(--ink-3); border-bottom: 1px solid var(--line); padding: 0; }
+.tu-secs button.on { color: var(--ink); font-weight: 700; }
+.tu-hi { display: grid; gap: 14px; margin: 18px 0 24px; text-align: center; }
+.tu-no { font: 600 19px/1.35 var(--serif); color: var(--ok); }
