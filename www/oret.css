@@ -1,0 +1,13 @@
+/* Øret. Solo tokens de styles.css, para que valga en cualquier dirección visual. */
+[data-c="oret"] { --c: var(--listening); }
+.or .exam-body .inner { min-height: 100%; display: flex; flex-direction: column; }
+.or-clip { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 22px; padding-top: 5vh; }
+.or-text { font: 500 25px/1.5 var(--serif); text-align: center; }
+.or-gap { display: inline-block; width: 2.4em; height: .95em; vertical-align: -.1em; border-bottom: 3px solid var(--line); }
+.or-gap.now { border-color: var(--c); }
+.or-ok { color: var(--ok); }
+.or-bad { color: var(--bad); }
+.or-es { font-size: 15px; color: var(--ink-2); text-align: center; }
+.or-dock { margin-top: auto; width: 100%; padding: 14px 0 6px; }
+.or-opts { display: flex; gap: 10px; }
+.or-opt { flex: 1; min-height: 62px; border: 0; border-radius: 14px; background: var(--surface); box-shadow: var(--shadow); font: 600 20px var(--serif); color: var(--ink); }
