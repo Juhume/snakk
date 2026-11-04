@@ -1,0 +1,42 @@
+/* Hoy, dirección B «el papel de ahora» (la que ganó en la maqueta). */
+.hoy { padding-top: calc(10px + env(safe-area-inset-top)); }
+.hoy-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+.hoy-head h1 { font: 600 30px/1.1 var(--serif); margin: 6px 0 0; }
+.hoy-count { border: 0; background: none; padding: 0; color: var(--ink); text-align: right; flex: none; display: grid; justify-items: end; gap: 3px; }
+.hoy-n { display: flex; align-items: center; gap: 8px; }
+.hoy-count b { font: 600 26px/1 var(--serif); }
+.hoy-count small { font: 12px var(--sans); color: var(--ink-3); }
+.hoy-res { display: flex; gap: 4px; }
+.hoy-res i { width: 8px; height: 8px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--ink-3); }
+.hoy-res i.on { background: var(--listening); box-shadow: none; }
+.hoy .road { display: flex; gap: 5px; }
+.hoy .road .d { width: 30px; height: 30px; aspect-ratio: auto; border-radius: 9px; font-size: 12px; font-weight: 600; }
+.road .d.reserva { background: transparent; box-shadow: inset 0 0 0 1.5px var(--listening); color: var(--ink-2); }
+.hoy .road .d.today { box-shadow: inset 0 0 0 2px var(--ink); }
+.hoy-date { font-size: 13px; color: var(--ink-3); margin: 12px 2px 12px; }
+.hoy-date::first-letter { text-transform: uppercase; }
+
+.hoy .today-list { gap: 8px; }
+.hoy .task { padding: 12px; gap: 12px; border: 1px solid transparent; box-shadow: var(--shadow); }
+.hoy .task::before { display: none; }
+.hoy .task.next { border-color: color-mix(in srgb, var(--listening) 65%, transparent); box-shadow: var(--shadow); }
+.hoy .task .ico, .hoy .task .check { width: 44px; height: 44px; border-radius: 12px; border: 0; background: var(--surface-2); color: var(--ink-2); }
+.hoy .task .ico.who { background: var(--listening); color: #fff; font: 700 19px var(--serif); }
+.hoy .task.done .check { background: var(--ok); }
+.hoy .task .t-sub { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hoy .task.extra { box-shadow: none; background: transparent; border: 1.5px dashed var(--line); }
+.hoy-bars { display: flex; align-items: center; gap: 2px; height: 20px; margin-top: 3px; }
+.hoy-bars i { width: 3px; border-radius: 2px; background: var(--ink-3); opacity: .7; }
+.hoy-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--listening); flex: none; margin-right: 4px; }
+
+.hoy-tur { display: block; margin-top: 16px; border-radius: var(--radius); padding: 14px; background: #23345a; color: #f3ead8; text-decoration: none; }
+.hoy-tur .head { display: flex; gap: 12px; align-items: center; }
+.hoy-tur .pl { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #f3ead8; color: #1a2a4a; display: grid; place-items: center; }
+.hoy-tur .pl svg { width: 20px; height: 20px; }
+.hoy-tur b { font: 600 19px var(--serif); display: block; }
+.hoy-tur small { color: #b8c0d4; font-size: 13px; }
+.hoy-tur ul { list-style: none; margin: 12px 0 0; padding: 10px 0 0; border-top: 1px solid rgba(255, 255, 255, .14); font-size: 14px; display: grid; gap: 6px; }
+.hoy-tur li { display: flex; flex-wrap: wrap; gap: 0 8px; }
+.hoy-tur li span { color: #b8c0d4; }
+.hoy-tur li s { color: #8e99b5; text-decoration-color: #ff8f73; }
+.hoy-tur li em { font-style: normal; color: #ffdb96; }
