@@ -1,0 +1,10 @@
+# Recordatorio por Telegram, solo si hoy queda algo por hacer. Necesita TELEGRAM_BOT_TOKEN y TELEGRAM_CHAT_ID en el .env;
+# las horas (SNAKK_AVISO_*) también van ahí. Solo usa la biblioteca estándar y ffmpeg: vale el Python del sistema.
+[Unit]
+Description=Snakk: aviso por Telegram si queda algo por hacer
+After=network-online.target snakk.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/snakk
+ExecStart=/usr/bin/python3 server/aviso.py

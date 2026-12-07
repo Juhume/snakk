@@ -1,0 +1,10 @@
+# Por la mañana; si el equipo estaba apagado, al arrancar (no repite un envío ya hecho).
+[Unit]
+Description=Snakk: envío del Tur a las 07:30
+
+[Timer]
+OnCalendar=*-*-* 07:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

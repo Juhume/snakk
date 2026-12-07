@@ -1,0 +1,10 @@
+# Manda el Tur de esta noche por Telegram, en silencio (si no hay, calla). Mismas variables que el aviso.
+[Unit]
+Description=Snakk: envía el Tur por Telegram
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/snakk
+ExecStart=%h/snakk/venv/bin/python build/tur.py enviar
+Nice=10

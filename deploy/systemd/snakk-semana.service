@@ -1,0 +1,13 @@
+# Mantiene 7 episodios y 3 conversaciones por delante al nivel actual: los escribe Claude y build.py les pone voz.
+# Necesita el CLI de Claude con sesión iniciada. Si ya los hay, no hace nada.
+[Unit]
+Description=Snakk: episodios y conversaciones por delante
+After=network-online.target snakk.service
+
+[Service]
+Type=oneshot
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=%h/snakk
+# un paso que falla no se lleva por delante a los demás; la unit acaba en fallo igualmente
+ExecStart=/bin/sh -c 'venv/bin/python build/episodes.py ahead; a=$$?; venv/bin/python build/build.py; b=$$?; venv/bin/python build/escenas.py ahead; c=$$?; [ $$a = 0 ] && [ $$b = 0 ] && [ $$c = 0 ]'
+Nice=10

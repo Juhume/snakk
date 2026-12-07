@@ -1,0 +1,10 @@
+# Cada 15 minutos: aviso.py decide si toca según tus horas (SNAKK_AVISO_*) y lo ya mandado hoy; si no, no hace nada.
+[Unit]
+Description=Snakk: ¿toca avisar?
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=false
+
+[Install]
+WantedBy=timers.target

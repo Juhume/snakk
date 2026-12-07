@@ -1,0 +1,5 @@
+# Python 3.11+. Además, en el sistema: ffmpeg. Opcional: Claude Code (el CLI `claude`) para corregir y escribir.
+numpy>=2
+faster-whisper>=1.2,<2   # nb-whisper: transcribe lo que dices y comprueba las voces
+piper-tts>=1.8,<2        # voces locales; la 2.0 cambia el nombre del módulo (piper → piper_tts)
+edge-tts>=7              # voces de la nube para la serie (sin cuenta; si falla, Piper)

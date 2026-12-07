@@ -1,0 +1,15 @@
+# El Tur: un MP3 de ~24 min hecho con lo que intentaste decir hoy (sin práctica en 3 días, no se hace).
+# Necesita el CLI de Claude, las voces de Piper y nb-whisper. Pico de ~1,1 GB de RAM.
+[Unit]
+Description=Snakk: el Tur de esta noche
+After=network-online.target snakk.service
+
+[Service]
+Type=oneshot
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=%h/snakk
+ExecStart=%h/snakk/venv/bin/python build/tur.py hoy
+Nice=10
+# si falta memoria, que caiga esto y no otro servicio
+OOMScoreAdjust=500
+TimeoutStartSec=45min

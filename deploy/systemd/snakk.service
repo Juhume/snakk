@@ -1,0 +1,19 @@
+# Plantilla de unit de usuario (systemctl --user). Supone el repo en ~/snakk: si está en otro sitio, cambia las rutas.
+# Copia en ~/.config/systemd/user/ y: systemctl --user daemon-reload && systemctl --user enable --now snakk
+[Unit]
+Description=Snakk: noruego para hablar y entender (web + API en 127.0.0.1:8935)
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+# el CLI de Claude suele vivir en ~/.local/bin, que los servicios de usuario no llevan en el PATH
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=%h/snakk
+# sin episodios publicados no hay nada que servir: espera a build/build.py (5 min como mucho)
+ExecStartPre=/bin/sh -c 'for i in $(seq 60); do [ -f www/data/index.json ] && exit 0; sleep 5; done; exit 1'
+ExecStart=%h/snakk/venv/bin/python -u server/app.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,10 @@
+# Antes de las 04:00, cuando acaba el día de Snakk: así entra todo lo de hoy.
+[Unit]
+Description=Snakk: el Tur, cada noche a las 03:10
+
+[Timer]
+OnCalendar=*-*-* 03:10:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
